@@ -1,0 +1,46 @@
+{
+ "residents": 156831,
+ "all_six_15": {
+  "walk": 63.7,
+  "bike_comfort": 61.8,
+  "bike_any": 93.9,
+  "car": 99.5
+ },
+ "nature_15": {
+  "walk": 0.6,
+  "bike_comfort": 15.2,
+  "bike_any": 27.3,
+  "car": 91.4
+ },
+ "nature_15_greenway": {
+  "walk": 0.6,
+  "bike_comfort": 15.2
+ },
+ "nature_30_walk": {
+  "today": 8.5,
+  "greenway": 9.1
+ },
+ "infra_km_city": {
+  "cycle path or track": 41.9,
+  "painted lane": 62.0
+ },
+ "infra_km_metro": {
+  "cycle path or track": 78.9,
+  "painted lane": 62.0
+ },
+ "infra_pieces": 25,
+ "largest_piece_km": 90.0,
+ "largest_piece_share": 63.9,
+ "lts_km_city": {
+  "1": 44.7,
+  "2": 744.2,
+  "3": 85.4,
+  "4": 79.8
+ },
+ "pairs_comfortable_pct": 19.5,
+ "greenway_km": 6.2,
+ "greenway_lts_today_km": {
+  "1": 2.85,
+  "2": 3.34
+ }
+}

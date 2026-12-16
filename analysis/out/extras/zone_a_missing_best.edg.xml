@@ -1,0 +1,461 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <!-- HCL 303/2016 Zone A streets missing from the package-0 truck ban -->
+    <edge id="-15805248#2"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="14030318#4"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="15805248#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="19796781#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/><lane index="3" disallow="truck trailer"/></edge>
+    <edge id="28180435#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="472286337#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="472286338#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="472286338#0-AddedOffRampEdge"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="472286338#2"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="537810717#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/><lane index="3" disallow="truck trailer"/><lane index="4" disallow="truck trailer"/></edge>
+    <edge id="687198198#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="687198203#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/><lane index="3" disallow="truck trailer"/><lane index="4" disallow="truck trailer"/></edge>
+    <edge id="704769968#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="704769968#2"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="704782856#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="75981757#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="-24876474"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-25674483#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-25674483#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="13978748#4"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="24876474"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="25674483#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="705052856#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="20857319#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="1591644624#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="17095923#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="17097018#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="17097018#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15805247#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15805247#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15738097#1"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1591876631#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="16291319#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-13970187#11"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-13970187#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-13970187#8"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="13970187#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="13970187#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="13970187#9"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-13854836#12"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="-13854836#7"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="-1385728127#1"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="13854836#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="13854836#8"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1385728127#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="45875779"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="45875780#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="686200615"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="686200618"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="15136390#1"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="15136445#2"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1589669215#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1589669215#1"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1589669215#13"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1589669215#4"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1590005170"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="172674826#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="174817997#2"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="5031607"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="536392284#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="687198199"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="687198200#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/><lane index="3" disallow="truck trailer"/><lane index="4" disallow="truck trailer"/></edge>
+    <edge id="705063216"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="892517433"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="-19796406#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-687216085#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="19796400#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="19796406#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="19796532#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="34699111"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="34699112"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="472284145#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="687216085#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="687233867#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15805272#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15805272#1-AddedOnRampEdge"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="15805272#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15805333#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15805333#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-15805303#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-15805303#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-233295364"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15805303#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15805303#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15805303#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-98297586#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-1462592523#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-35875812#11"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-35875812#15"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-35875812#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-35875812#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-35875812#9"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="35875812#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="35875812#10"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="35875812#12"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="35875812#16"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="35875812#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="35875812#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-20025772#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-20025772#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24289070#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24289070#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-98321085"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15556056"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="20025772#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="20025772#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24289070#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24289070#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="100614894"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="1072706097"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="13043836#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="1461664934#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="209898544"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="209899163#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="231473810#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="28557943#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="28557943#1"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="472284144#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/><lane index="3" disallow="truck trailer"/></edge>
+    <edge id="5031598#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="5035483#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="632963580"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="-369971171"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="369971171"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-1533194479"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-15556060#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15556060#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="15556060#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24210015#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24210023"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24210022#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24210022#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24210027#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24210027#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="686994462#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24210601#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24210601#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="1462591404#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="1511860406#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="895138213#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="1137718219#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1137718219#3"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1137718219#4"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="13045663#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="13045663#15"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="13045663#3"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="13045663#5"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="13045663#9"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="174817998#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="174817998#11"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="174817998#12"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="174817998#2"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="174817998#4"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="174817998#7"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="669153053#11"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="669153053#12"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="669153053#13"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="669153053#7"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="669153053#9"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="-1233068196"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382677"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24382676"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382676"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="22703719"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23884512"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382552"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="22703721"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="314416466#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382517#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382517#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24382518#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24382518#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382518#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382518#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382516#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382516#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24382360#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382360#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24382297"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382297"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24382283#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382283#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24382282"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382282"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382281"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24382277#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24211705#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24211705#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24211705#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24211705#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24211703#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24211703#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24211703#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24211707#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24211707#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24211703#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24211703#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24211703#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24211707#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24211707#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24383099#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24383099#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24383099#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24383099#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24383099#7"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24383099#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24383099#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24383099#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24383099#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24383099#7"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24211700#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24211700#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24211700#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24211700#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23884515#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23884515#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23884515#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23884515#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23884515#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23884515#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23884515#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23884515#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067183#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067183#10"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067183#12"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067183#14"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067183#15"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067183#17"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067183#19"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067183#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067183#7"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067183#8"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067183#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067183#12"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067183#13"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067183#15"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067183#16"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067183#19"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067183#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067183#7"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067183#8"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067183#9"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24211600#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-304488609"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24211600#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="304488609"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067185#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067185#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067185#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067185#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067185#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067185#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067185#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067185#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24071533#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-303120998#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23323837#10"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23323837#12"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23323837#14"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23323837#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23323837#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23323837#8"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23323837#9"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23323837#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23323837#10"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23323837#11"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23323837#13"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23323837#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23323837#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23323837#9"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24069652"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24069652"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067214#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067214#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067216#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067216#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067207#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24067207#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067207#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24067207#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23323839#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23323839#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-707100367#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-707100367#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-707100367#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-707100367#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-707100367#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-707100369#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-707100369#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-707100369#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-995582192#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-995582192#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="707100367#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="707100367#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="707100367#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="707100367#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="707100367#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="707100369#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="707100369#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="707100369#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="995582192#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="995582192#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23885764#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23885764#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885764#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885764#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23885766#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23885766#7"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885766#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885766#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-22879533#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-22879533#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-22879533#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-236672211#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-237241595"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="22879533#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="22879533#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="22879533#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="236672210"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="236672211#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="237241595"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-1460433996"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23885793#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="1460433921"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="1460433996"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-1460434231"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-303123690#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="1460434254"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="303123690#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="789841760#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-303123288#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-303123288#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="303123288#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="303123288#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-22879530#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="22879530#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23886032#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23886032#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="22879529#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="22879529#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23886032#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23886032#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23885794#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885794#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-22879523#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="22879523#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885776#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-303122987#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-303122987#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="303122987#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="303122987#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23885819#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23885820#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23885820#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885819#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885819#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885820#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-23885774#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24069665#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24069665#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885773#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885773#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="23885774#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24069665#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24069665#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-303123526#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-303123526#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-303123533#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="303123526#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="303123526#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="303123533#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="303123553#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-13972840#10"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-13972840#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-13972840#9"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="109865420#0-AddedOnRampEdge"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="13972840#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="13972840#10"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="13972840#7"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="13974322#1"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="13974322#4"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="13978668#2"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="13978668#3"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1462591563#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1462591563#2"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1462592009#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1462592009#2"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1462592009#4"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1462592009#6"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1485422307#3"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1511860407"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="1592264652#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="1592264653#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="16290467#1"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="16290467#10"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="16290467#3"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="16290467#4"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="16290467#6"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="16290592#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="16290592#3"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="16290612#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="206849862#3"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="206849866"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="206849867"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="206849867-AddedOffRampEdge"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="236455670#3"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="236455670#4"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="705065502"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="705066164"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="705066165#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/><lane index="3" disallow="truck trailer"/></edge>
+    <edge id="705066166#0"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/><lane index="3" disallow="truck trailer"/></edge>
+    <edge id="919502616"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/></edge>
+    <edge id="919502618"><lane index="0" disallow="truck trailer"/><lane index="1" disallow="truck trailer"/><lane index="2" disallow="truck trailer"/></edge>
+    <edge id="-1462591875#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-16290311#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-19795993#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="1462591494"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="16290311#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="19795993#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="20864513#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="20864513#10"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="20864513#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="20864513#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="20864513#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="20864513#7"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="20864513#8"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-1484504683"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24259935#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24259935#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24259935#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24259935#7"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24259935#8"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-995582197"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-995582198#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-995582198#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="1484504858#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24259935#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24259935#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24259935#6"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24259935#7"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24259935#8"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="995582197"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="995582198#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="995582198#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-220526667#8"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-220526669"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24310215#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24310215#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24310215#4"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="-24310215#5"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="220526667#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="220526668#1"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="220526668#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="220526669"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24310215#0"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24310215#2"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24310215#3"><lane index="0" disallow="truck trailer"/></edge>
+    <edge id="24310215#5"><lane index="0" disallow="truck trailer"/></edge>
+</edges>

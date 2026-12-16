@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<connections>
+    <delete from="-1106556795#1" to="20453972#0"/>  <!-- Strada Horia -> Strada A. D. Xenopol across the main road at 5150023241 -->
+    <delete from="1489927876#0" to="13970514#0"/>  <!-- Strada Romul Veliciu -> Strada Romul Veliciu across the main road at 33616998 -->
+    <delete from="15738099#0" to="16066557#0"/>  <!-- Bulevardul Revoluției -> Strada Crișan across the main road at 33616727 -->
+</connections>

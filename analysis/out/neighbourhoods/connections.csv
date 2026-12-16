@@ -1,0 +1,74 @@
+a,b,adjacent,straight_m,walk_m,detour,walk_min,bike_min,car_peak_min,car_free_min,river,railway
+6 Vânători,Funcționarilor,True,4315,5170,1.2,64.6,20.7,5.2,4.0,False,True
+6 Vânători,Grădiște,True,3767,5979,1.59,74.7,23.9,7.8,5.0,False,True
+6 Vânători,Livada,True,4941,8288,1.68,103.6,33.2,15.3,6.0,False,True
+6 Vânători,Poltura,True,2833,4442,1.57,55.5,17.8,6.8,4.8,False,True
+6 Vânători,Sânleani,True,8287,11945,1.44,149.3,47.8,15.8,6.6,False,True
+Alfa,Aradu Nou,True,2707,3596,1.33,45.0,14.4,5.9,4.6,True,False
+Alfa,Cadaș-Silvaș,True,2175,2866,1.32,35.8,11.5,3.8,2.2,False,True
+Alfa,Drăgășani,True,1508,1691,1.12,21.1,6.8,2.2,1.9,False,False
+Alfa,Mureșel,True,2010,2206,1.1,27.6,8.8,3.8,3.3,True,False
+Alfa,Pârneava,True,1698,1983,1.17,24.8,7.9,2.4,2.0,False,False
+Aradu Nou,Mureșel,True,1806,2668,1.48,33.3,10.7,2.8,2.2,True,False
+Aradu Nou,Subcetate,True,2395,3090,1.29,38.6,12.4,4.0,2.7,False,False
+Aradu Nou,Sânicolaul Mic,True,2041,2397,1.17,30.0,9.6,8.1,4.8,False,True
+Bujac,Cadaș-Silvaș,True,1360,2647,1.95,33.1,10.6,3.0,2.6,False,True
+Bujac,Gai,True,3497,4373,1.25,54.7,17.5,4.4,3.5,False,True
+Bujac,Ion G. Duca,True,1531,2016,1.32,25.2,8.1,2.3,1.8,False,True
+Bujac,Zona Industrială Vest,True,5705,6962,1.22,87.0,27.8,7.3,6.0,True,True
+Bujac,Șega,True,1861,2030,1.09,25.4,8.1,2.0,1.8,False,True
+Cadaș-Silvaș,Confecții,True,652,854,1.31,10.7,3.4,1.2,1.0,False,False
+Cadaș-Silvaș,Pârneava,True,1516,1800,1.19,22.5,7.2,3.4,2.3,False,False
+Cadaș-Silvaș,Șega,True,1610,1985,1.23,24.8,7.9,2.3,1.9,False,False
+Centru,Drăgășani,True,1164,1401,1.2,17.5,5.6,2.2,1.7,False,False
+Centru,Funcționarilor,True,1067,1291,1.21,16.1,5.2,5.4,2.4,False,False
+Centru,Grădiște,True,2222,2565,1.15,32.1,10.3,8.8,3.5,False,True
+Centru,Micălaca,True,2552,3252,1.27,40.6,13.0,7.5,4.9,True,True
+Centru,Mureșel,True,1584,1698,1.07,21.2,6.8,3.6,2.3,True,False
+Centru,Pârneava,True,1102,1162,1.05,14.5,4.6,2.8,1.4,False,False
+Centru,Subcetate,True,1815,2195,1.21,27.4,8.8,5.3,3.1,True,False
+Confecții,Funcționarilor,True,1969,2312,1.17,28.9,9.2,4.6,2.4,False,False
+Confecții,Pârneava,True,985,1351,1.37,16.9,5.4,3.0,2.0,False,False
+Confecții,Șega,True,1201,1484,1.24,18.6,5.9,1.6,1.4,False,False
+Drăgășani,Mureșel,True,764,941,1.23,11.8,3.8,2.4,1.9,True,False
+Drăgășani,Pârneava,True,1231,1619,1.32,20.2,6.5,2.6,1.8,False,False
+Funcționarilor,Grădiște,True,1362,1950,1.43,24.4,7.8,5.1,2.8,False,True
+Funcționarilor,Micălaca,True,2660,2916,1.1,36.4,11.7,6.1,4.6,False,True
+Funcționarilor,Poltura,True,2525,3203,1.27,40.0,12.8,5.4,3.6,False,True
+Funcționarilor,Pârneava,True,1598,1883,1.18,23.5,7.5,4.2,2.4,False,False
+Funcționarilor,Șega,True,1595,2178,1.37,27.2,8.7,3.9,2.8,False,False
+Fântânele,Sânicolaul Mic,True,3977,4065,1.02,50.8,16.3,19.3,3.4,False,False
+Gai,Ion G. Duca,True,3191,3428,1.07,42.8,13.7,4.0,2.6,False,True
+Gai,Poltura,True,3061,3333,1.09,41.7,13.3,3.8,2.6,False,True
+Gai,Zona Industrială Vest,True,4319,6822,1.58,85.3,27.3,4.3,3.8,True,False
+Grădiște,Livada,True,5856,6693,1.14,83.7,26.8,9.9,5.0,False,False
+Grădiște,Micălaca,True,2289,3414,1.49,42.7,13.7,7.6,5.5,False,True
+Grădiște,Sânleani,True,7371,9778,1.33,122.2,39.1,10.3,5.7,True,False
+Ion G. Duca,Poltura,True,416,539,1.3,6.7,2.2,1.0,0.7,False,False
+Ion G. Duca,Șega,True,968,1109,1.15,13.9,4.4,2.4,1.7,False,False
+Livada,Sânleani,True,4050,4966,1.23,62.1,19.9,2.6,2.2,False,False
+Livada,Zimandu Nou,True,3033,3515,1.16,43.9,14.1,21.8,7.2,False,False
+Micălaca,Subcetate,True,1913,2457,1.28,30.7,9.8,5.0,4.0,True,True
+Micălaca,Sânicolaul Mic,True,3683,5104,1.39,63.8,20.4,10.6,7.0,True,False
+Micălaca,Sânleani,True,7149,8202,1.15,102.5,32.8,12.8,5.9,True,True
+Micălaca,Vladimirescu,True,4014,4634,1.15,57.9,18.5,13.6,5.8,False,False
+Mureșel,Subcetate,True,1179,1783,1.51,22.3,7.1,2.8,2.0,True,False
+Poltura,Șega,True,1178,1492,1.27,18.6,6.0,2.3,1.8,False,False
+Sânleani,Vladimirescu,True,5484,6997,1.28,87.5,28.0,18.3,8.6,False,True
+Zona Industrială Vest,Centru,False,9359,11113,1.19,138.9,44.5,13.3,9.6,True,True
+Cadaș-Silvaș,Centru,False,2562,2781,1.09,34.8,11.1,5.2,3.0,False,False
+Gai,Centru,False,6366,6912,1.09,86.4,27.6,10.4,6.8,False,True
+Zimandu Nou,Centru,False,10678,10882,1.02,136.0,43.5,34.4,12.8,False,True
+Ion G. Duca,Centru,False,3179,3590,1.13,44.9,14.4,7.2,4.3,False,False
+Șega,Centru,False,2212,2728,1.23,34.1,10.9,5.5,3.2,False,False
+Bujac,Centru,False,3664,4195,1.14,52.4,16.8,6.9,4.4,False,True
+Alfa,Centru,False,2432,2825,1.16,35.3,11.3,3.4,2.6,False,False
+Aradu Nou,Centru,False,3386,4037,1.19,50.5,16.1,5.8,4.0,True,False
+Confecții,Centru,False,1950,2184,1.12,27.3,8.7,4.9,2.6,False,False
+Poltura,Centru,False,3330,3753,1.13,46.9,15.0,7.4,4.2,False,False
+6 Vânători,Centru,False,5370,6342,1.18,79.3,25.4,9.2,5.4,False,True
+Fântânele,Centru,False,7789,9157,1.18,114.5,36.6,28.2,9.6,True,True
+Sânicolaul Mic,Centru,False,4127,5092,1.23,63.7,20.4,11.6,6.7,True,True
+Livada,Centru,False,8077,8667,1.07,108.3,34.7,18.2,8.2,False,True
+Sânleani,Centru,False,9268,10875,1.17,135.9,43.5,18.6,8.9,True,True
+Vladimirescu,Centru,False,6540,7309,1.12,91.4,29.2,20.2,10.0,True,True

@@ -1,0 +1,145 @@
+{
+ "ref": "nandhni-p0b-model-fix",
+ "scen": "nandhni-plan",
+ "dead_ref": 448,
+ "dead_scen": 464,
+ "new_dead": [
+  {
+   "id": "-1446235454#1",
+   "name": "Strada Nicolae Bălcescu",
+   "type": "highway.secondary",
+   "m": 151,
+   "lonlat": [
+    21.31668,
+    46.17036
+   ],
+   "to_node": "132322300"
+  },
+  {
+   "id": "-1489935282#1",
+   "name": "Piața Bibici Margareta",
+   "type": "highway.secondary",
+   "m": 19,
+   "lonlat": [
+    21.32012,
+    46.17049
+   ],
+   "to_node": "1835556113"
+  },
+  {
+   "id": "13040460#9",
+   "name": "Calea Romanilor",
+   "type": "highway.primary",
+   "m": 168,
+   "lonlat": [
+    21.32315,
+    46.16201
+   ],
+   "to_node": "2199381137"
+  },
+  {
+   "id": "1489935273#0",
+   "name": "Strada Romul Veliciu",
+   "type": "highway.tertiary",
+   "m": 69,
+   "lonlat": [
+    21.31997,
+    46.17564
+   ],
+   "to_node": "13656719656"
+  },
+  {
+   "id": "1591644629#4",
+   "name": "Bulevardul Decebal",
+   "type": "highway.tertiary",
+   "m": 33,
+   "lonlat": [
+    21.31987,
+    46.16787
+   ],
+   "to_node": "2199309153"
+  },
+  {
+   "id": "209746520#0",
+   "name": "Strada Preparandiei",
+   "type": "highway.secondary",
+   "m": 22,
+   "lonlat": [
+    21.31976,
+    46.16628
+   ],
+   "to_node": "2199341031"
+  },
+  {
+   "id": "302873901",
+   "name": "",
+   "type": "highway.residential",
+   "m": 11,
+   "lonlat": [
+    21.3114,
+    46.18144
+   ],
+   "to_node": "3073229689"
+  },
+  {
+   "id": "439000252#4",
+   "name": "Strada Tribunul Dobra",
+   "type": "highway.primary",
+   "m": 16,
+   "lonlat": [
+    21.31698,
+    46.16966
+   ],
+   "to_node": "33616740"
+  },
+  {
+   "id": "519535438#0",
+   "name": "Strada Episcopiei",
+   "type": "highway.tertiary",
+   "m": 165,
+   "lonlat": [
+    21.31526,
+    46.17555
+   ],
+   "to_node": "2452460110"
+  },
+  {
+   "id": "533224272#0",
+   "name": "Strada Episcopiei",
+   "type": "highway.tertiary",
+   "m": 114,
+   "lonlat": [
+    21.31124,
+    46.17434
+   ],
+   "to_node": "249227814"
+  },
+  {
+   "id": "536145589#2",
+   "name": "Strada Banatului",
+   "type": "highway.primary",
+   "m": 98,
+   "lonlat": [
+    21.32183,
+    46.15934
+   ],
+   "to_node": "2199381135"
+  },
+  {
+   "id": "608272184",
+   "name": "Strada A. D. Xenopol",
+   "type": "highway.tertiary",
+   "m": 0,
+   "lonlat": [
+    21.31842,
+    46.17534
+   ],
+   "to_node": "8297632660"
+  }
+ ],
+ "cut_off": [],
+ "main_network_edges": [
+  9299,
+  9288
+ ]
+}

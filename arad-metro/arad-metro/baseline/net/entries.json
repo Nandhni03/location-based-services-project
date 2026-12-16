@@ -1,0 +1,274 @@
+[
+  {
+    "index": 0,
+    "direction": "out",
+    "edge": "-1065864376",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ709C"
+  },
+  {
+    "index": 1,
+    "direction": "in",
+    "edge": "-125348792#1",
+    "type": "highway.tertiary",
+    "name": "Tisa Nouă-Cruceni",
+    "ref": "DJ682A"
+  },
+  {
+    "index": 2,
+    "direction": "out",
+    "edge": "-22703395#0",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ790"
+  },
+  {
+    "index": 3,
+    "direction": "in",
+    "edge": "-22722311#12",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ682"
+  },
+  {
+    "index": 4,
+    "direction": "out",
+    "edge": "-243093586",
+    "type": "highway.tertiary",
+    "name": "",
+    "ref": "DC105"
+  },
+  {
+    "index": 5,
+    "direction": "out",
+    "edge": "-25524417",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ682"
+  },
+  {
+    "index": 6,
+    "direction": "out",
+    "edge": "-30163886#1",
+    "type": "highway.primary",
+    "name": "",
+    "ref": "DN7"
+  },
+  {
+    "index": 7,
+    "direction": "out",
+    "edge": "-30413651#5",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ791"
+  },
+  {
+    "index": 8,
+    "direction": "in",
+    "edge": "-36947390#5",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ709C"
+  },
+  {
+    "index": 9,
+    "direction": "out",
+    "edge": "-373602839#0",
+    "type": "highway.primary",
+    "name": "",
+    "ref": "DN7B"
+  },
+  {
+    "index": 10,
+    "direction": "out",
+    "edge": "-656510269#0",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ790"
+  },
+  {
+    "index": 11,
+    "direction": "out",
+    "edge": "-661622764#2",
+    "type": "highway.trunk",
+    "name": "",
+    "ref": "DN79"
+  },
+  {
+    "index": 12,
+    "direction": "out",
+    "edge": "-714025542#4",
+    "type": "highway.primary",
+    "name": "",
+    "ref": "DN69"
+  },
+  {
+    "index": 13,
+    "direction": "in",
+    "edge": "-727490169#4",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ709"
+  },
+  {
+    "index": 14,
+    "direction": "out",
+    "edge": "-97212291#1",
+    "type": "highway.primary",
+    "name": "",
+    "ref": "DN7"
+  },
+  {
+    "index": 15,
+    "direction": "out",
+    "edge": "-98655187#13",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ709B"
+  },
+  {
+    "index": 16,
+    "direction": "in",
+    "edge": "1065484221",
+    "type": "highway.primary",
+    "name": "",
+    "ref": "DN7"
+  },
+  {
+    "index": 17,
+    "direction": "out",
+    "edge": "161883783#2",
+    "type": "highway.tertiary",
+    "name": "Tisa Nouă-Cruceni",
+    "ref": "DJ682A"
+  },
+  {
+    "index": 18,
+    "direction": "in",
+    "edge": "22703395#0",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ790"
+  },
+  {
+    "index": 19,
+    "direction": "out",
+    "edge": "22722311#11",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ682"
+  },
+  {
+    "index": 20,
+    "direction": "in",
+    "edge": "243093582",
+    "type": "highway.tertiary",
+    "name": "",
+    "ref": "DC105"
+  },
+  {
+    "index": 21,
+    "direction": "in",
+    "edge": "25524417",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ682"
+  },
+  {
+    "index": 22,
+    "direction": "in",
+    "edge": "300096122#0",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ790"
+  },
+  {
+    "index": 23,
+    "direction": "out",
+    "edge": "304129571",
+    "type": "highway.motorway",
+    "name": "",
+    "ref": "A1"
+  },
+  {
+    "index": 24,
+    "direction": "in",
+    "edge": "30413651#0",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ791"
+  },
+  {
+    "index": 25,
+    "direction": "out",
+    "edge": "317946583",
+    "type": "highway.motorway",
+    "name": "",
+    "ref": "A1"
+  },
+  {
+    "index": 26,
+    "direction": "in",
+    "edge": "373602839#0",
+    "type": "highway.primary",
+    "name": "",
+    "ref": "DN7B"
+  },
+  {
+    "index": 27,
+    "direction": "in",
+    "edge": "661622764#0",
+    "type": "highway.trunk",
+    "name": "",
+    "ref": "DN79"
+  },
+  {
+    "index": 28,
+    "direction": "in",
+    "edge": "684970284",
+    "type": "highway.motorway",
+    "name": "",
+    "ref": "A1"
+  },
+  {
+    "index": 29,
+    "direction": "in",
+    "edge": "714025542#0",
+    "type": "highway.primary",
+    "name": "",
+    "ref": "DN69"
+  },
+  {
+    "index": 30,
+    "direction": "out",
+    "edge": "727490169#0",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ709"
+  },
+  {
+    "index": 31,
+    "direction": "in",
+    "edge": "90524500",
+    "type": "highway.motorway",
+    "name": "",
+    "ref": "A1"
+  },
+  {
+    "index": 32,
+    "direction": "in",
+    "edge": "97212291#0",
+    "type": "highway.primary",
+    "name": "",
+    "ref": "DN7"
+  },
+  {
+    "index": 33,
+    "direction": "in",
+    "edge": "98654925#0",
+    "type": "highway.secondary",
+    "name": "",
+    "ref": "DJ709B"
+  }
+]

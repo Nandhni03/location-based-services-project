@@ -1,0 +1,10 @@
+{
+ "city": {
+  "all_six_pct": 70.2,
+  "mean_walk_min": 7.7,
+  "farthest_need_min": 12.7,
+  "gini_mean_min": 0.363
+ },
+ "links_total_all_six": 625,
+ "services_final_pct": 81.5
+}

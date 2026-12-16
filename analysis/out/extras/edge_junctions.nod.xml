@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+    <!-- R2b: the five worst remaining give-way junctions at the city's edge (top queues with the full plan + ring), made adaptive lights -->
+    <node id="278161585" type="traffic_light"/> <!-- Centura Est south, 46.1269 21.3753 -->
+    <node id="1280069344" type="traffic_light"/> <!-- Centura Nord, 46.2104 21.3503 -->
+    <node id="11171756198" type="traffic_light"/> <!-- DN7 east entry, 46.154 21.4406 -->
+    <node id="13283010752" type="traffic_light"/> <!-- Deviere DN7 x Str. Progresului -->
+    <node id="1738387065" type="traffic_light"/> <!-- north-east entry, 46.1989 21.4299 -->
+</nodes>

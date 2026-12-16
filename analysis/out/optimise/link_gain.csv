@@ -1,0 +1,13 @@
+u,v,rank,barrier,length_m,detour_now_m,residents_all_six,resident_needs_gained,between,at,u_lonlat,v_lonlat,cum_residents_all_six
+16032,32675,1,railway,90,513,319,319,Micălaca / Subcetate,Micălaca,"21.34817,46.17493","21.34925,46.17525",319
+2947,8287,2,Mures,223,1714,136,288,Mureșel / Drăgășani,Mureșel,"21.31366,46.16172","21.31301,46.15976",455
+4278,23680,3,railway,104,769,76,470,Ion G. Duca / Bujac,Ion G. Duca,"21.28766,46.19872","21.28740,46.19963",531
+7375,45828,4,railway,117,1037,43,43,Funcționarilor / Grădiște,Funcționarilor,"21.32112,46.19297","21.31972,46.19257",574
+7678,23915,5,railway,105,576,0,299,Sânicolaul Mic / Aradu Nou,Sânicolaul Mic,"21.33376,46.14364","21.33473,46.14298",574
+2304,38590,6,railway,114,2789,28,64,Micălaca / Grădiște,Micălaca,"21.34465,46.18239","21.34487,46.18340",602
+2969,8342,7,Mures,204,2147,0,168,Drăgășani / Mureșel,Drăgășani,"21.30645,46.16112","21.30696,46.15932",602
+11418,18291,8,Mures,209,679,13,13,Centru / Funcționarilor,Centru,"21.32334,46.17727","21.32571,46.17636",615
+6816,45019,9,Mures,210,1232,0,80,Mureșel / Aradu Nou,Subcetate,"21.32955,46.16068","21.32686,46.16096",615
+3440,49871,10,railway,94,502,4,41,Grădiște / Funcționarilor,Grădiște,"21.33965,46.18567","21.34008,46.18488",619
+17808,26622,11,Mures,229,1656,2,45,Mureșel / Centru,Subcetate,"21.32873,46.16578","21.32605,46.16489",621
+2299,7064,12,railway,57,714,4,11,Micălaca / Grădiște,Micălaca,"21.35011,46.18207","21.34955,46.18240",625

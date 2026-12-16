@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <!-- West side of the theatre and of Piata Avram Iancu: fully pedestrian (no tram tracks here) -->
+    <delete id="533223971#4"/>  <!-- Bd. Revolutiei, west of the theatre, southbound, 52 m -->
+    <delete id="23866222#0"/>   <!-- Piata Avram Iancu, west side, southbound, 137 m -->
+    <!-- East side: tram tracks run here, so closed to cars/trucks/motorcycles but open to trams, buses, emergency -->
+    <edge id="704784153#0" disallow="passenger truck motorcycle"/>  <!-- Piata Avram Iancu, east side, northbound, 66 m -->
+    <edge id="209742259#0" disallow="passenger truck motorcycle"/>  <!-- Piata Avram Iancu, east side, northbound, 50 m -->
+    <edge id="75981757#0" disallow="passenger truck motorcycle"/>   <!-- Bd. Revolutiei, east of the theatre, northbound, 74 m -->
+    <!-- Gheorghe Lazar pedestrian from the square to Bd. Dragalina (PMUD 9.4.10) -->
+    <delete id="23622475#0"/>  <!-- Str. Gheorghe Lazar, square -> Bd. Decebal, one-way, 141 m -->
+    <delete id="23622475#3"/>  <!-- Str. Gheorghe Lazar, Bd. Decebal -> Bd. Dragalina, one-way, 68 m -->
+</edges>

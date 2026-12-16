@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-16T14:35:05.509249+00:00 by Eclipse SUMO netconvert 1.29.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <osm-files value="../../analysis/out/trams/tram.osm"/>
+    </input>
+
+    <output>
+        <output-file value="../../analysis/out/trams/tram.net.xml"/>
+        <plain-output-prefix value="../../analysis/out/trams/tram"/>
+    </output>
+
+    <projection>
+        <proj value="+proj=utm +zone=34 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"/>
+    </projection>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+        <offset.x value="-507846.63"/>
+        <offset.y value="-5102302.61"/>
+    </processing>
+
+    <edge_removal>
+        <remove-edges.isolated value="true"/>
+    </edge_removal>
+
+    <railway>
+        <railway.topology.repair value="true"/>
+    </railway>
+
+    <formats>
+        <osm.all-attributes value="false"/>
+    </formats>
+
+    <report>
+        <no-warnings value="true"/>
+    </report>
+
+</netconvertConfiguration>
+-->
+
+<tlLogics version="1.20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tllogic_file.xsd">
+    <tlLogic id="9437280443" type="static" programID="0" offset="0">
+        <phase duration="82" state="G"/>
+        <phase duration="3"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+    <tlLogic id="9437280450" type="static" programID="0" offset="0">
+        <phase duration="82" state="G"/>
+        <phase duration="3"  state="y"/>
+        <phase duration="5"  state="r"/>
+    </tlLogic>
+
+    <connection from="181090106#0" to="181090106#1" fromLane="0" toLane="0" tl="9437280450" linkIndex="0"/>
+    <connection from="997269032#0" to="997269032#1" fromLane="0" toLane="0" tl="9437280443" linkIndex="0"/>
+</tlLogics>

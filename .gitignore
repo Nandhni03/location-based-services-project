@@ -1,0 +1,17 @@
+*.zip
+.venv*/
+__pycache__/
+.DS_Store
+.claude/
+.remember/
+/traffic-lab/
+/backups/
+/downloads/
+/valhalla/
+/other/
+/analysis/out/replay/
+/analysis/out/pt/
+/arad-metro/arad-metro/LBS2026/
+/arad-metro/arad-metro/scenarios/*/out/
+/arad-metro/arad-metro/scenarios/*/build/
+/arad-metro/arad-metro/bulkprefix.*

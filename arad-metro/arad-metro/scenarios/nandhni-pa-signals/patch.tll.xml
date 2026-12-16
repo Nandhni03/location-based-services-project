@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Package A companion fix: 4 lights switched from fixed to adaptive (actuated) timing.
+     Same phase order and states as the generated programs; green phases get minDur/maxDur.
+     Dragalina x Balcescu also fixes the double-stop error: links 8,9 (northbound Dragalina,
+     second stop line) get yielding green in phases 4-5, where links 2-4 (first stop line) are green. -->
+<tlLogics>
+    <tlLogic id="joinedS_1835556113_6439426820" type="actuated" programID="0" offset="0">
+        <phase duration="35" minDur="10" maxDur="50" state="GgrrrGgrGG"/>
+        <phase duration="5"                          state="yyrrrGgrGG"/>
+        <phase duration="6"  minDur="4"  maxDur="12" state="rrrrrGGrGG"/>
+        <phase duration="5"                          state="rrrrryyryy"/>
+        <phase duration="34" minDur="10" maxDur="55" state="rrGGGrrGgg"/>
+        <phase duration="5"                          state="rryyyrrygg"/>
+    </tlLogic>
+    <tlLogic id="GS_5150023241" type="actuated" programID="0" offset="0">
+        <phase duration="42" minDur="10" maxDur="60" state="GGGGrrrr"/>
+        <phase duration="3"                          state="Gyyyrrrr"/>
+        <phase duration="42" minDur="10" maxDur="60" state="GrrrGGGG"/>
+        <phase duration="3"                          state="Grrryyyy"/>
+    </tlLogic>
+    <tlLogic id="joinedS_132312031_5174315671" type="actuated" programID="0" offset="0">
+        <phase duration="27" minDur="8" maxDur="50" state="rGGGGrrGGGGGrrrrrr"/>
+        <phase duration="3"                         state="ryyyyrrGyyyyrrrrrr"/>
+        <phase duration="27" minDur="8" maxDur="50" state="rrrrrGGGrrrrGGGGGg"/>
+        <phase duration="3"                         state="rrrrrGyGrrrryyyyyy"/>
+        <phase duration="27" minDur="8" maxDur="50" state="GgrrrGrGGGrrrrrrrr"/>
+        <phase duration="3"                         state="ygrrryrGGGrrrrrrrr"/>
+    </tlLogic>
+    <tlLogic id="joinedS_132309698_6431847912" type="actuated" programID="0" offset="0">
+        <phase duration="42" minDur="10" maxDur="60" state="rrrGGGGGrr"/>
+        <phase duration="3"                          state="rrryyyyyrr"/>
+        <phase duration="42" minDur="10" maxDur="60" state="GGGrrrrrGG"/>
+        <phase duration="3"                          state="yyyrrrrryy"/>
+    </tlLogic>
+</tlLogics>

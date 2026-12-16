@@ -1,0 +1,33 @@
+{
+  "seed": 42,
+  "begin": 0,
+  "end": 3600,
+  "internal_trips_per_hour": 6000,
+  "internal_min_distance_m": 500,
+  "entry_vehicles_per_hour": {
+    "highway.motorway": 0,
+    "highway.trunk": 848,
+    "highway.primary": 765,
+    "highway.secondary": 216,
+    "highway.tertiary": 0,
+    "": 0
+  },
+  "entry_overrides": {
+    "-125348792#1": 216,
+    "-714025542#4": 1047,
+    "161883783#2": 216,
+    "714025542#0": 1047
+  },
+  "truck_share": 0.08,
+  "sources": {
+    "basis": "No Arad counts. At the instructor's request every volume is carried over from the Timișoara baseline (traffic-lab/baseline/demand/demand.json, built from the PATJ Timiș and PMUD Timișoara counts), road by road on the rules below. These are assumptions, not Arad measurements.",
+    "DN69": "1047 veh/h each way: the same road, Timișoara–Arad; Timișoara's DN69 entry volume (~14,200 MZA 2010, PATJ Timiș fig. 18, scaled to the 2015 city-edge total, peak hour 7%, half each way)",
+    "highway.trunk (DN79)": "848 veh/h each way: Timișoara's trunk entry DN59",
+    "highway.primary (DN7 west, DN7 east, DN7B)": "765 veh/h each way: mean of Timișoara's primary national-road entries DN6 east 1180, DN6 west 324, DN59A 509, DN69 1047",
+    "highway.secondary (DJ682, DJ709, DJ709B, DJ709C, DJ790, DJ791) and DJ682A": "216 veh/h each way: Timișoara's value for its uncounted county roads (mean of DJ592, DJ593, DJ691 in 2005, PATJ Timiș table 3, scaled)",
+    "highway.motorway (A1)": "0: as in Timișoara, where no A1 count was found",
+    "highway.tertiary (DC105)": "0: as Timișoara's communal roads, no count",
+    "internal_trips_per_hour": "6000: Timișoara's value, which has no source; not scaled to Arad's size",
+    "truck_share": "0.08: Timișoara's value, which has no source"
+  }
+}

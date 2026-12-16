@@ -1,0 +1,496 @@
+{
+ "scenario": "nandhni-p0b-model-fix",
+ "zone_a_streets": 122,
+ "status": {
+  "partly banned": 8,
+  "banned": 31,
+  "not in network": 17,
+  "NOT banned": 66
+ },
+ "notbanned": [
+  [
+   "M. Stănescu",
+   165,
+   "centre"
+  ],
+  [
+   "Andrei Mureșanu",
+   598,
+   "centre"
+  ],
+  [
+   "Iustin Marșieu",
+   395,
+   "centre"
+  ],
+  [
+   "Corneliu Coposu",
+   1169,
+   "centre"
+  ],
+  [
+   "Bulevardul Iuliu Maniu",
+   2442,
+   "centre"
+  ],
+  [
+   "Bihorului",
+   1024,
+   "centre"
+  ],
+  [
+   "Traian Moșoiu",
+   244,
+   "centre"
+  ],
+  [
+   "Alecu Russo",
+   251,
+   "centre"
+  ],
+  [
+   "Vasile Milea",
+   430,
+   "centre"
+  ],
+  [
+   "Ioan Alexandru",
+   856,
+   "centre"
+  ],
+  [
+   "Piața Academician Caius Iacob",
+   671,
+   "centre"
+  ],
+  [
+   "Mărțișor",
+   162,
+   "centre"
+  ],
+  [
+   "Onisifor Ghibu",
+   273,
+   "centre"
+  ],
+  [
+   "Aleea Răsăritului",
+   630,
+   "centre"
+  ],
+  [
+   "Piața Sporturilor",
+   450,
+   "centre"
+  ],
+  [
+   "Aleea Călimănești",
+   441,
+   "centre"
+  ],
+  [
+   "M. Olinescu",
+   106,
+   "centre"
+  ],
+  [
+   "Calea Radnei",
+   5698,
+   "Micălaca"
+  ],
+  [
+   "Dosoftei",
+   545,
+   "Micălaca"
+  ],
+  [
+   "Lermontov",
+   396,
+   "Micălaca"
+  ],
+  [
+   "Liliac",
+   570,
+   "Micălaca"
+  ],
+  [
+   "Viorelelor",
+   215,
+   "Micălaca"
+  ],
+  [
+   "Maximilian",
+   220,
+   "Micălaca"
+  ],
+  [
+   "Fabius",
+   242,
+   "Micălaca"
+  ],
+  [
+   "Crinului",
+   260,
+   "Micălaca"
+  ],
+  [
+   "Adrian",
+   220,
+   "Micălaca"
+  ],
+  [
+   "Bujor",
+   280,
+   "Micălaca"
+  ],
+  [
+   "Lalelelor",
+   626,
+   "Micălaca"
+  ],
+  [
+   "Luncii",
+   653,
+   "Micălaca"
+  ],
+  [
+   "Cerbului",
+   675,
+   "Micălaca"
+  ],
+  [
+   "Poiana",
+   693,
+   "Micălaca"
+  ],
+  [
+   "Zefir",
+   309,
+   "Micălaca"
+  ],
+  [
+   "Argeș",
+   154,
+   "Micălaca"
+  ],
+  [
+   "I. Toader",
+   317,
+   "Micălaca"
+  ],
+  [
+   "Severin",
+   322,
+   "Micălaca"
+  ],
+  [
+   "Caius Lepa",
+   536,
+   "Micălaca"
+  ],
+  [
+   "Bârzava",
+   298,
+   "Micălaca"
+  ],
+  [
+   "Imașului",
+   406,
+   "Micălaca"
+  ],
+  [
+   "Abrud",
+   2944,
+   "Micălaca"
+  ],
+  [
+   "Prieteniei",
+   722,
+   "Micălaca"
+  ],
+  [
+   "Simion Popa",
+   1343,
+   "Micălaca"
+  ],
+  [
+   "Milova",
+   492,
+   "Micălaca"
+  ],
+  [
+   "Pășunii",
+   1174,
+   "Micălaca"
+  ],
+  [
+   "Gherghinei",
+   345,
+   "Micălaca"
+  ],
+  [
+   "Busuioc",
+   347,
+   "Micălaca"
+  ],
+  [
+   "Fluierului",
+   325,
+   "Micălaca"
+  ],
+  [
+   "Săvârșin",
+   463,
+   "Micălaca"
+  ],
+  [
+   "Simfoniei",
+   476,
+   "Micălaca"
+  ],
+  [
+   "Piața Soarelui",
+   2140,
+   "Micălaca"
+  ],
+  [
+   "Vrancei",
+   1652,
+   "Micălaca"
+  ],
+  [
+   "Stânjenel",
+   1713,
+   "Micălaca"
+  ],
+  [
+   "Alba Iulia",
+   728,
+   "Micălaca"
+  ],
+  [
+   "Zalău",
+   292,
+   "Micălaca"
+  ],
+  [
+   "Sighișoara",
+   470,
+   "Micălaca"
+  ],
+  [
+   "Nucet",
+   392,
+   "Micălaca"
+  ],
+  [
+   "Batiștei",
+   410,
+   "Micălaca"
+  ],
+  [
+   "Felix",
+   473,
+   "Micălaca"
+  ],
+  [
+   "Tușnad",
+   313,
+   "Micălaca"
+  ],
+  [
+   "Beiuș",
+   485,
+   "Micălaca"
+  ],
+  [
+   "Vaslui",
+   639,
+   "Micălaca"
+  ],
+  [
+   "Frăției",
+   1395,
+   "Micălaca"
+  ],
+  [
+   "Dreptății",
+   1389,
+   "Micălaca"
+  ],
+  [
+   "Ciobanului",
+   1317,
+   "Micălaca"
+  ],
+  [
+   "Bulevardul Nicolae Titulescu",
+   6690,
+   "river"
+  ],
+  [
+   "Splaiul General Gheorghe Magheru",
+   1861,
+   "river"
+  ],
+  [
+   "Diogene",
+   1480,
+   "Subcetate"
+  ]
+ ],
+ "partly": [
+  [
+   "Bulevardul Revoluției",
+   2074,
+   3667,
+   "between Str. Peneș Curcanul and Teatrul de Stat"
+  ],
+  [
+   "Crișan",
+   266,
+   1687,
+   ""
+  ],
+  [
+   "Tudor Vladimirescu",
+   200,
+   516,
+   ""
+  ],
+  [
+   "Elena Ghiba Birta",
+   388,
+   462,
+   ""
+  ],
+  [
+   "Ștefan Augustin Doinaș",
+   278,
+   1009,
+   ""
+  ],
+  [
+   "Dimitrie Bolintineanu",
+   162,
+   368,
+   ""
+  ],
+  [
+   "Splaiul Praporgescu",
+   508,
+   2144,
+   ""
+  ],
+  [
+   "Cetății",
+   2536,
+   4694,
+   "Subcetate district"
+  ]
+ ],
+ "extra_banned_streets": 125,
+ "extra_banned_km": 67.1,
+ "extra_top": [
+  [
+   "Strada Andrei Șaguna",
+   30
+  ],
+  [
+   "Strada Hunedoarei",
+   22
+  ],
+  [
+   "Strada Vârful cu dor",
+   15
+  ],
+  [
+   "Strada Mihail Kogălniceanu",
+   15
+  ],
+  [
+   "Strada Mucius Scaevola",
+   14
+  ],
+  [
+   "Strada Zrenjanin",
+   12
+  ],
+  [
+   "Bulevardul Regele Mihai I",
+   10
+  ],
+  [
+   "Strada Mărășești",
+   10
+  ],
+  [
+   "Strada Ioan Rusu Șirianu",
+   10
+  ],
+  [
+   "Strada Remus",
+   10
+  ],
+  [
+   "Strada Eroul Necunoscut",
+   10
+  ],
+  [
+   "Strada 9 Mai",
+   10
+  ],
+  [
+   "Strada Gheorghe Doja",
+   10
+  ],
+  [
+   "Strada Cuza Vodă",
+   10
+  ],
+  [
+   "Strada Patria",
+   10
+  ],
+  [
+   "Strada Ialomiței",
+   10
+  ],
+  [
+   "Strada Clopoțeilor",
+   10
+  ],
+  [
+   "Strada Episcopiei",
+   10
+  ],
+  [
+   "Strada Liviu Rebreanu",
+   8
+  ],
+  [
+   "Strada Oituz",
+   8
+  ],
+  [
+   "Strada Preparandiei",
+   8
+  ],
+  [
+   "Strada Cozia",
+   8
+  ],
+  [
+   "Strada Ciocârliei",
+   8
+  ],
+  [
+   "Strada Nicola Alexici",
+   8
+  ],
+  [
+   "Strada Bârsei",
+   8
+  ]
+ ]
+}

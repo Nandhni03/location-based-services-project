@@ -1,0 +1,56 @@
+{
+ "trucks_local": 586,
+ "trucks_through": 692,
+ "through_km_in_city": 2571.5,
+ "share_on_legal_routes": 0.731,
+ "off_route_streets_km": [
+  [
+   "Strada Profesor Doctor Aurel Ardelean",
+   108.1
+  ],
+  [
+   "Deviere DN7",
+   88.3
+  ],
+  [
+   "(unnamed primary)",
+   80.3
+  ],
+  [
+   "Bulevardul Nicolae Titulescu",
+   44.4
+  ],
+  [
+   "(unnamed secondary)",
+   41.4
+  ],
+  [
+   "Strada Câmpurilor",
+   25.2
+  ],
+  [
+   "Calea Iuliu Maniu",
+   18.5
+  ],
+  [
+   "Strada Voinicilor",
+   15.6
+  ],
+  [
+   "Strada Corneliu Coposu",
+   12.7
+  ],
+  [
+   "(unnamed residential)",
+   12.4
+  ],
+  [
+   "Strada Abatorului",
+   12.0
+  ],
+  [
+   "Strada Pompei",
+   11.9
+  ]
+ ]
+}

@@ -1,0 +1,20 @@
+#!/usr/bin/env bash
+# Runs a lab command inside the trafficlab Docker image.
+# Called through the symlinks in <project>/.venv/bin/ (python, sumo, sumo-gui, netedit, ...),
+# so the course's ".venv/bin/python tools/x.py" commands work unchanged.
+set -euo pipefail
+ROOT=/home/nandhni/Documents/uvt-gis/master/lbs-course
+cmd=$(basename "$0"); [ "$cmd" = lab ] && { cmd=$1; shift; }
+case "$cmd" in python|python3) cmd=/opt/venv/bin/python ;; esac
+tty=(); [ -t 0 ] && [ -t 1 ] && tty=(-it)
+x11=()
+if [ -n "${DISPLAY:-}" ]; then
+  x11=(-e DISPLAY="$DISPLAY" -v /tmp/.X11-unix:/tmp/.X11-unix:ro)
+  [ -f "${XAUTHORITY:-$HOME/.Xauthority}" ] && x11+=(-e XAUTHORITY=/tmp/.Xauthority -v "${XAUTHORITY:-$HOME/.Xauthority}":/tmp/.Xauthority:ro)
+fi
+# Scripts may start sumo-gui/netedit in the background and exit (e.g. run_scenario.py --gui);
+# keep the container alive until those windows are closed, otherwise they would vanish at once.
+keepalive='"$@"; rc=$?; while grep -qsxE "sumo-gui|netedit" /proc/[0-9]*/comm; do sleep 1; done; exit $rc'
+exec docker run --rm "${tty[@]}" --init --network none \
+  -u "$(id -u):$(id -g)" -v "$ROOT":"$ROOT" -w "$PWD" "${x11[@]}" \
+  trafficlab:1.29 sh -c "$keepalive" sh "$cmd" "$@"

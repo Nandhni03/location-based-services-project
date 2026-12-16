@@ -1,0 +1,123 @@
+street,section_limit,area,edges,length_m,banned_m,status
+Bulevardul Revoluției,between Str. Peneș Curcanul and Teatrul de Stat,centre,36,3667,2074,partly banned
+Tribunul Dobra,,centre,9,563,563,banned
+Grigore Alexandrescu,between Piața Avram Iancu and Str. Cozia,centre,13,846,846,banned
+Gheorghe Barițiu,,centre,3,450,450,banned
+Mețianu,,centre,0,0,0,not in network
+Vasile Goldiș,,centre,3,274,274,banned
+Mihai Eminescu,between Str. Ștefan Cicio Pop and Bd. Revoluției,centre,10,953,953,banned
+Lucian Blaga,,centre,3,360,360,banned
+Vasile Alecsandri,,centre,1,213,213,banned
+Horia,,centre,6,444,444,banned
+Cloșca,,centre,1,185,185,banned
+Crișan,,centre,10,1687,266,partly banned
+M. Stănescu,,centre,1,165,0,NOT banned
+Andrei Mureșanu,,centre,4,598,0,NOT banned
+Tudor Vladimirescu,,centre,3,516,200,partly banned
+Gheorghe Popa de Teiuș,,centre,5,506,506,banned
+Elena Ghiba Birta,,centre,3,462,388,partly banned
+Iustin Marșieu,,centre,1,395,0,NOT banned
+Barabas Bella,,centre,0,0,0,not in network
+Ștefan Augustin Doinaș,,centre,8,1009,278,partly banned
+Corneliu Coposu,between Str. Ștefan Augustin Doinaș and Piața Podgoria,centre,10,1169,0,NOT banned
+Piața Podgoria,,centre,0,0,0,not in network
+Peneș Curcanul,between Bd. Revoluției and Str. Bihorului,centre,0,0,0,not in network
+Bulevardul Iuliu Maniu,,centre,15,2442,0,NOT banned
+Pasajul rutier Micălaca,,centre,0,0,0,not in network
+Bihorului,,centre,10,1024,0,NOT banned
+Pasajul rutier Grădiște,,centre,0,0,0,not in network
+Traian Moșoiu,,centre,4,244,15,NOT banned
+Dimitrie Bolintineanu,,centre,4,368,162,partly banned
+Alecu Russo,,centre,6,251,0,NOT banned
+Carol Davilla,,centre,0,0,0,not in network
+Ion C. Brătianu,,centre,6,503,503,banned
+Andreescu,,centre,2,134,134,banned
+Nicolae Grigorescu,,centre,3,174,174,banned
+Piața Luther,,centre,0,0,0,not in network
+Blajului,,centre,2,100,100,banned
+Romul Veliciu,also called Parâng,centre,3,114,114,banned
+Xenopol,,centre,3,99,99,banned
+1 Decembrie 1918,,centre,1,89,89,banned
+Aviator Georgescu,,centre,3,372,372,banned
+Unirii,,centre,3,269,269,banned
+Nicolae Bălcescu,,centre,4,468,468,banned
+Romulus Cărpinișan,,centre,2,120,120,banned
+Mozart,,centre,4,247,247,banned
+Dacilor,between Str. Gheorghe Lazăr and Str. Paris,centre,8,874,874,banned
+Bulevardul Decebal,,centre,15,1135,1135,banned
+Gheorghe Lazăr,,centre,4,473,473,banned
+Bulevardul Dragalina,,centre,10,701,701,banned
+Vasile Milea,,centre,1,430,0,NOT banned
+Splaiul Praporgescu,,centre,17,2144,508,partly banned
+Sebeșului,,centre,0,0,0,not in network
+Piața Mihai Viteazul,,centre,1,107,107,banned
+Piața Catedralei,,centre,1,67,67,banned
+Ioan Alexandru,,centre,10,856,0,NOT banned
+Piața Academician Caius Iacob,,centre,13,671,0,NOT banned
+Mărțișor,,centre,2,162,0,NOT banned
+Onisifor Ghibu,,centre,4,273,0,NOT banned
+Neculce Plugarilor,,centre,0,0,0,not in network
+Aleea Răsăritului,,centre,2,630,0,NOT banned
+Piața Sporturilor,,centre,5,450,0,NOT banned
+Aleea Călimănești,,centre,2,441,0,NOT banned
+M. Olinescu,,centre,3,106,0,NOT banned
+Calea Radnei,between Pasajul Micălaca and Str. Renașterii,Micălaca,44,5698,0,NOT banned
+Dosoftei,,Micălaca,2,545,0,NOT banned
+Lermontov,,Micălaca,2,396,0,NOT banned
+Liliac,,Micălaca,2,570,0,NOT banned
+Viorelelor,,Micălaca,1,215,0,NOT banned
+Maximilian,,Micălaca,1,220,0,NOT banned
+Fabius,,Micălaca,1,242,0,NOT banned
+Crinului,,Micălaca,2,260,0,NOT banned
+Adrian,,Micălaca,4,220,0,NOT banned
+Bujor,,Micălaca,2,280,0,NOT banned
+Lalelelor,,Micălaca,2,626,0,NOT banned
+Luncii,,Micălaca,2,653,0,NOT banned
+Cerbului,,Micălaca,2,675,0,NOT banned
+Poiana,,Micălaca,2,693,0,NOT banned
+Zefir,,Micălaca,1,309,0,NOT banned
+Argeș,,Micălaca,1,154,0,NOT banned
+I. Toader,,Micălaca,4,317,0,NOT banned
+Severin,,Micălaca,10,322,0,NOT banned
+Caius Lepa,,Micălaca,10,536,0,NOT banned
+Bârzava,,Micălaca,4,298,0,NOT banned
+Imașului,,Micălaca,8,406,0,NOT banned
+Zorelelor,,Micălaca,0,0,0,not in network
+Abrud,between Str. Imașului and Str. Renașterii,Micălaca,20,2944,0,NOT banned
+Prieteniei,,Micălaca,4,722,0,NOT banned
+Miorița,,Micălaca,0,0,0,not in network
+Simion Popa,,Micălaca,8,1343,0,NOT banned
+Milova,,Micălaca,2,492,0,NOT banned
+Aleea Cenad,,Micălaca,0,0,0,not in network
+Pășunii,,Micălaca,14,1174,0,NOT banned
+Gherghinei,,Micălaca,2,345,0,NOT banned
+Busuioc,,Micălaca,2,347,0,NOT banned
+Fluierului,,Micălaca,2,325,0,NOT banned
+Săvârșin,,Micălaca,4,463,0,NOT banned
+Simfoniei,,Micălaca,2,476,0,NOT banned
+Piața Soarelui,,Micălaca,20,2140,0,NOT banned
+Vrancei,between Str. Pășunii and Str. Renașterii,Micălaca,4,1652,0,NOT banned
+Stânjenel,between Str. Pășunii and Str. Renașterii,Micălaca,4,1713,0,NOT banned
+Alba Iulia,,Micălaca,11,728,0,NOT banned
+Zalău,,Micălaca,4,292,0,NOT banned
+Sighișoara,,Micălaca,5,470,0,NOT banned
+Nucet,,Micălaca,4,392,0,NOT banned
+Batiștei,,Micălaca,2,410,0,NOT banned
+Felix,,Micălaca,6,473,0,NOT banned
+Tușnad,,Micălaca,2,313,0,NOT banned
+Aleea Borsec,,Micălaca,0,0,0,not in network
+Beiuș,,Micălaca,3,485,0,NOT banned
+Vaslui,,Micălaca,4,639,0,NOT banned
+Frăției,between Str. Felix and Str. Renașterii,Micălaca,6,1395,0,NOT banned
+Dreptății,between Str. Felix and Str. Renașterii,Micălaca,8,1389,0,NOT banned
+Ciobanului,between Str. Beiuș and Str. Renașterii,Micălaca,7,1317,0,NOT banned
+Marginii,between Str. Vaslui and Str. Renașterii,Micălaca,0,0,0,not in network
+Calea Romanilor,up to Podul Traian,river,12,1261,1261,banned
+Splaiul Toth Sandor,,river,12,1235,1235,banned
+Paris,,river,2,154,154,banned
+Bulevardul Nicolae Titulescu,,river,43,6690,576,NOT banned
+Podul rutier spre Subcetate,,river,0,0,0,not in network
+Splaiul General Gheorghe Magheru,up to the Micălaca viaduct,river,13,1861,0,NOT banned
+Cetății,Subcetate district,Subcetate,46,4694,2536,partly banned
+Eugen Popa,Subcetate district,Subcetate,0,0,0,not in network
+Diogene,road link Aradul Nou - Micălaca,Subcetate,14,1480,0,NOT banned

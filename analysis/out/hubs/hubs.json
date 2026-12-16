@@ -1,0 +1,260 @@
+[
+{
+"neighbourhood": "Micălaca",
+"residents_est": 24286,
+"all_six_pct": 69.3,
+"without_all_six": 7456.0,
+"missing": [],
+"school": 2,
+"gp_pharmacy": 13,
+"grocery": 22,
+"park": 2
+},
+{
+"neighbourhood": "Sânicolaul Mic",
+"residents_est": 5474,
+"all_six_pct": 0.0,
+"without_all_six": 5474.0,
+"missing": [
+"pharmacy or doctor",
+"park",
+"tram or bus stop",
+"post, bank or library"
+],
+"school": 1,
+"gp_pharmacy": 1,
+"grocery": 3,
+"park": 0
+},
+{
+"neighbourhood": "Bujac",
+"residents_est": 4944,
+"all_six_pct": 5.7,
+"without_all_six": 4662.0,
+"missing": [
+"food shop",
+"pharmacy or doctor",
+"park",
+"post, bank or library"
+],
+"school": 2,
+"gp_pharmacy": 0,
+"grocery": 0,
+"park": 0
+},
+{
+"neighbourhood": "Alfa",
+"residents_est": 7517,
+"all_six_pct": 40.0,
+"without_all_six": 4510.0,
+"missing": [
+"post, bank or library"
+],
+"school": 1,
+"gp_pharmacy": 1,
+"grocery": 10,
+"park": 4
+},
+{
+"neighbourhood": "Aradu Nou",
+"residents_est": 6594,
+"all_six_pct": 34.9,
+"without_all_six": 4293.0,
+"missing": [
+"park"
+],
+"school": 1,
+"gp_pharmacy": 2,
+"grocery": 3,
+"park": 7
+},
+{
+"neighbourhood": "Gai",
+"residents_est": 4659,
+"all_six_pct": 10.7,
+"without_all_six": 4160.0,
+"missing": [
+"pharmacy or doctor",
+"school",
+"tram or bus stop"
+],
+"school": 3,
+"gp_pharmacy": 0,
+"grocery": 8,
+"park": 3
+},
+{
+"neighbourhood": "6 Vânători",
+"residents_est": 2097,
+"all_six_pct": 0.0,
+"without_all_six": 2097.0,
+"missing": [
+"pharmacy or doctor",
+"school",
+"tram or bus stop",
+"post, bank or library"
+],
+"school": 0,
+"gp_pharmacy": 0,
+"grocery": 0,
+"park": 1
+},
+{
+"neighbourhood": "Confecții",
+"residents_est": 2511,
+"all_six_pct": 35.3,
+"without_all_six": 1625.0,
+"missing": [
+"post, bank or library"
+],
+"school": 0,
+"gp_pharmacy": 0,
+"grocery": 3,
+"park": 0
+},
+{
+"neighbourhood": "Grădiște",
+"residents_est": 11494,
+"all_six_pct": 88.5,
+"without_all_six": 1322.0,
+"missing": [],
+"school": 5,
+"gp_pharmacy": 4,
+"grocery": 16,
+"park": 4
+},
+{
+"neighbourhood": "Șega",
+"residents_est": 15372,
+"all_six_pct": 91.5,
+"without_all_six": 1307.0,
+"missing": [],
+"school": 6,
+"gp_pharmacy": 12,
+"grocery": 23,
+"park": 2
+},
+{
+"neighbourhood": "Pârneava",
+"residents_est": 7367,
+"all_six_pct": 83.2,
+"without_all_six": 1238.0,
+"missing": [],
+"school": 1,
+"gp_pharmacy": 5,
+"grocery": 3,
+"park": 1
+},
+{
+"neighbourhood": "Mureșel",
+"residents_est": 5202,
+"all_six_pct": 78.2,
+"without_all_six": 1134.0,
+"missing": [],
+"school": 3,
+"gp_pharmacy": 0,
+"grocery": 2,
+"park": 2
+},
+{
+"neighbourhood": "Subcetate",
+"residents_est": 1297,
+"all_six_pct": 27.7,
+"without_all_six": 938.0,
+"missing": [
+"post, bank or library"
+],
+"school": 0,
+"gp_pharmacy": 0,
+"grocery": 2,
+"park": 3
+},
+{
+"neighbourhood": "Drăgășani",
+"residents_est": 3725,
+"all_six_pct": 78.9,
+"without_all_six": 786.0,
+"missing": [],
+"school": 5,
+"gp_pharmacy": 3,
+"grocery": 3,
+"park": 1
+},
+{
+"neighbourhood": "Cadaș-Silvaș",
+"residents_est": 433,
+"all_six_pct": 0.0,
+"without_all_six": 433.0,
+"missing": [
+"pharmacy or doctor",
+"park",
+"post, bank or library"
+],
+"school": 0,
+"gp_pharmacy": 0,
+"grocery": 1,
+"park": 0
+},
+{
+"neighbourhood": "Zona Industrială Vest",
+"residents_est": 337,
+"all_six_pct": 0.0,
+"without_all_six": 337.0,
+"missing": [
+"food shop",
+"pharmacy or doctor",
+"school",
+"park",
+"tram or bus stop",
+"post, bank or library"
+],
+"school": 0,
+"gp_pharmacy": 0,
+"grocery": 3,
+"park": 0
+},
+{
+"neighbourhood": "Poltura",
+"residents_est": 3417,
+"all_six_pct": 96.3,
+"without_all_six": 126.0,
+"missing": [],
+"school": 2,
+"gp_pharmacy": 0,
+"grocery": 10,
+"park": 0
+},
+{
+"neighbourhood": "Funcționarilor",
+"residents_est": 12686,
+"all_six_pct": 99.2,
+"without_all_six": 101.0,
+"missing": [],
+"school": 8,
+"gp_pharmacy": 27,
+"grocery": 24,
+"park": 5
+},
+{
+"neighbourhood": "Centru",
+"residents_est": 10608,
+"all_six_pct": 99.9,
+"without_all_six": 11.0,
+"missing": [],
+"school": 9,
+"gp_pharmacy": 24,
+"grocery": 22,
+"park": 17
+},
+{
+"neighbourhood": "Ion G. Duca",
+"residents_est": 11052,
+"all_six_pct": 100.0,
+"without_all_six": 0.0,
+"missing": [],
+"school": 1,
+"gp_pharmacy": 12,
+"grocery": 37,
+"park": 2
+}
+]

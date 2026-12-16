@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-16T14:35:05.509468+00:00 by Eclipse SUMO netconvert 1.29.0
+-->
+
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="../../analysis/out/trams/tram.nod.xml"/>
+        <edge-files value="../../analysis/out/trams/tram.edg.xml"/>
+        <connection-files value="../../analysis/out/trams/tram.con.xml"/>
+        <tllogic-files value="../../analysis/out/trams/tram.tll.xml"/>
+        <type-files value="../../analysis/out/trams/tram.typ.xml"/>
+        <osm-files value="../../analysis/out/trams/tram.osm"/>
+    </input>
+
+    <output>
+        <output-file value="../../analysis/out/trams/tram.net.xml"/>
+    </output>
+
+    <projection>
+        <proj value="+proj=utm +zone=34 +ellps=WGS84 +datum=WGS84 +units=m +no_defs"/>
+    </projection>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+        <offset.x value="-507846.63"/>
+        <offset.y value="-5102302.61"/>
+    </processing>
+
+    <edge_removal>
+        <remove-edges.isolated value="true"/>
+    </edge_removal>
+
+    <railway>
+        <railway.topology.repair value="true"/>
+    </railway>
+
+    <formats>
+        <osm.all-attributes value="false"/>
+    </formats>
+
+    <report>
+        <no-warnings value="true"/>
+    </report>
+
+</netconvertConfiguration>

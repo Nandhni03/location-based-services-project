@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nodes>
+    <!-- R2 ring-junction upgrade: give-way junctions where diverted traffic queues become traffic lights (made adaptive) -->
+    <node id="243532325" type="traffic_light"/> <!-- Centura Est x DJ682 (Fantanele) -->
+    <node id="132285367" type="traffic_light"/> <!-- Calea Zimandului merging into Centura Nord -->
+</nodes>

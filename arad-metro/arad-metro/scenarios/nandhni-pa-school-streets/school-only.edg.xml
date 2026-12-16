@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <!-- School streets, closed to cars for the morning drop-off hour (= the simulated peak hour) -->
+    <delete id="533224272#1"/>   <!-- Str. Episcopiei at Sc. Gimn. 1 Mihai Eminescu, 168 m -->
+    <delete id="-533224272#2"/>  <!-- Str. Episcopiei, opposite direction, 167 m -->
+    <delete id="47188483#0"/>    <!-- Str. Unirii at Colegiul National Moise Nicoara, 86 m -->
+    <delete id="23301325#0"/>    <!-- Str. Sava Tekelija at Sc. Gimn. nr. 2 / Francisc Neuman, 219 m -->
+</edges>

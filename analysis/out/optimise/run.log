@@ -1,0 +1,58 @@
+/home/nandhni/Documents/uvt-gis/master/lbs-course/arad-metro/arad-metro/../../analysis/optimise_access.py:85: DeprecationWarning: The 'unary_union' attribute is deprecated, use the 'union_all()' method instead.
+  inside = hx[hx.geometry.intersects(h.unary_union.convex_hull)]
+walk network: 52845 nodes 57776 segments
+frequent CTP stops: 136
+census residents placed on homes: 141,071 (hexagons with residents but no mapped home: 4,178)
+homes 10134 | residents reaching all six: 99,044 of 141,071.0 (70.2%)
+        neighbourhood  residents_est  all_six_pct  mean_walk_min  farthest_need_min  gini_mean_min  food shop min  pharmacy or doctor min  school min  park min  tram or bus stop min  post, bank or library min
+Zona Industrială Vest            337          0.0           44.8               50.0          0.017           50.0                    50.0        50.0      50.0                  18.9                       50.0
+       Sânicolaul Mic           5474          0.0           20.0               35.0          0.129            8.8                    17.4         9.5      34.0                  17.2                       32.9
+           6 Vânători           2097          0.0           19.6               26.5          0.132           12.5                    23.5        23.7       8.4                  22.8                       26.4
+                Bujac           4944          5.7           16.5               21.5          0.093           18.8                    21.5         9.4      18.5                  12.4                       18.2
+                  Gai           4659         10.7           16.2               31.6          0.244           10.3                    31.6        15.5       9.5                  17.4                       13.0
+         Cadaș-Silvaș            433          0.0           15.4               20.4          0.111           11.3                    16.8        12.4      18.4                  13.3                       19.9
+            Subcetate           1297         27.7           11.1               18.0          0.151            4.3                    14.8        13.9       4.5                  12.2                       16.6
+            Aradu Nou           6594         34.9           11.1               17.8          0.251            7.3                    12.3        13.1      15.9                   4.8                       13.5
+            Confecții           2511         35.3           10.2               15.7          0.081            5.5                     9.6        11.7      13.9                   5.2                       15.5
+                 Alfa           7517         40.0            7.6               16.8          0.256            3.1                     6.2         6.5       7.2                   5.7                       16.7
+            Drăgășani           3725         78.9            7.5               11.4          0.264            7.7                     8.0         5.8       6.8                   5.4                       11.0
+             Pârneava           7367         83.2            7.2               10.7          0.171            6.3                     5.7         7.7       8.5                   5.0                       10.0
+              Mureșel           5202         78.2            7.1               10.6          0.272            6.9                     9.6         6.1       4.3                   5.2                       10.5
+             Micălaca          24286         69.3            6.4               12.3          0.211            4.2                     4.9        11.1       5.4                   4.9                        8.1
+             Grădiște          11494         88.5            6.4                9.5          0.306            3.5                     6.8         7.8       5.3                   6.4                        8.6
+              Poltura           3417         96.3            6.2               10.5          0.104            1.6                     7.4         6.1       2.7                   9.2                       10.5
+                 Șega          15372         91.5            5.6                8.0          0.240            3.9                     4.8         4.6       6.4                   6.1                        7.6
+       Funcționarilor          12686         99.2            4.0                6.4          0.217            3.4                     3.5         5.4       3.9                   3.9                        4.1
+          Ion G. Duca          11052        100.0            3.9                5.9          0.190            3.0                     4.6         3.4       3.0                   4.1                        5.2
+               Centru          10608         99.9            3.7                6.2          0.179            3.6                     3.1         4.6       2.8                   4.7                        3.5
+CITY {'all_six_pct': np.float64(70.2), 'mean_walk_min': np.float64(7.7), 'farthest_need_min': np.float64(12.7), 'gini_mean_min': 0.363}
+candidate endpoints 8106 pairs within 230 m 211588
+candidates after detour filter: 5176
+{'i': 4300, 'u': 16032, 'v': 32675, 'rank': 1, 'barrier': 'railway', 'length_m': 90, 'detour_now_m': 513, 'residents_all_six': 319, 'resident_needs_gained': 319, 'between': 'Micălaca / Subcetate', 'at': 'Micălaca'}
+{'i': np.int64(693), 'u': 2947, 'v': 8287, 'rank': 2, 'barrier': 'Mures', 'length_m': 223, 'detour_now_m': 1714, 'residents_all_six': 136, 'resident_needs_gained': 288, 'between': 'Mureșel / Drăgășani', 'at': 'Mureșel'}
+{'i': np.int64(1325), 'u': 4278, 'v': 23680, 'rank': 3, 'barrier': 'railway', 'length_m': 104, 'detour_now_m': 769, 'residents_all_six': 76, 'resident_needs_gained': 470, 'between': 'Ion G. Duca / Bujac', 'at': 'Ion G. Duca'}
+{'i': np.int64(1678), 'u': 7375, 'v': 45828, 'rank': 4, 'barrier': 'railway', 'length_m': 117, 'detour_now_m': 1037, 'residents_all_six': 43, 'resident_needs_gained': 43, 'between': 'Funcționarilor / Grădiște', 'at': 'Funcționarilor'}
+{'i': np.int64(1695), 'u': 7678, 'v': 23915, 'rank': 5, 'barrier': 'railway', 'length_m': 105, 'detour_now_m': 576, 'residents_all_six': 0, 'resident_needs_gained': 299, 'between': 'Sânicolaul Mic / Aradu Nou', 'at': 'Sânicolaul Mic'}
+{'i': np.int64(4981), 'u': 2304, 'v': 38590, 'rank': 6, 'barrier': 'railway', 'length_m': 114, 'detour_now_m': 2789, 'residents_all_six': 28, 'resident_needs_gained': 64, 'between': 'Micălaca / Grădiște', 'at': 'Micălaca'}
+{'i': np.int64(581), 'u': 2969, 'v': 8342, 'rank': 7, 'barrier': 'Mures', 'length_m': 204, 'detour_now_m': 2147, 'residents_all_six': 0, 'resident_needs_gained': 168, 'between': 'Drăgășani / Mureșel', 'at': 'Drăgășani'}
+{'i': np.int64(4475), 'u': 11418, 'v': 18291, 'rank': 8, 'barrier': 'Mures', 'length_m': 209, 'detour_now_m': 679, 'residents_all_six': 13, 'resident_needs_gained': 13, 'between': 'Centru / Funcționarilor', 'at': 'Centru'}
+{'i': np.int64(2594), 'u': 6816, 'v': 45019, 'rank': 9, 'barrier': 'Mures', 'length_m': 210, 'detour_now_m': 1232, 'residents_all_six': 0, 'resident_needs_gained': 80, 'between': 'Mureșel / Aradu Nou', 'at': 'Subcetate'}
+{'i': np.int64(5093), 'u': 3440, 'v': 49871, 'rank': 10, 'barrier': 'railway', 'length_m': 94, 'detour_now_m': 502, 'residents_all_six': 4, 'resident_needs_gained': 41, 'between': 'Grădiște / Funcționarilor', 'at': 'Grădiște'}
+{'i': np.int64(3215), 'u': 17808, 'v': 26622, 'rank': 11, 'barrier': 'Mures', 'length_m': 229, 'detour_now_m': 1656, 'residents_all_six': 2, 'resident_needs_gained': 45, 'between': 'Mureșel / Centru', 'at': 'Subcetate'}
+{'i': np.int64(4994), 'u': 2299, 'v': 7064, 'rank': 12, 'barrier': 'railway', 'length_m': 57, 'detour_now_m': 714, 'residents_all_six': 4, 'resident_needs_gained': 11, 'between': 'Micălaca / Grădiște', 'at': 'Micălaca'}
+service sites 3626
+{'rank': 1, 'type': 'service point', 'neighbourhood': 'Alfa', 'lonlat': '21.29547,46.16618', 'residents_all_six': 4992, 'cum_pct_all_six': np.float64(73.7)}
+{'rank': 2, 'type': 'service point', 'neighbourhood': 'Confecții', 'lonlat': '21.28908,46.18302', 'residents_all_six': 2019, 'cum_pct_all_six': np.float64(75.2)}
+{'rank': 3, 'type': 'pocket park or playground', 'neighbourhood': 'Șega', 'lonlat': '21.29542,46.18159', 'residents_all_six': 1450, 'cum_pct_all_six': np.float64(76.2)}
+{'rank': 4, 'type': 'service point', 'neighbourhood': 'Mureșel', 'lonlat': '21.30869,46.15287', 'residents_all_six': 1314, 'cum_pct_all_six': np.float64(77.1)}
+{'rank': 5, 'type': 'service point', 'neighbourhood': 'Gai', 'lonlat': '21.27797,46.20978', 'residents_all_six': 983, 'cum_pct_all_six': np.float64(77.8)}
+{'rank': 6, 'type': 'service point', 'neighbourhood': 'Grădiște', 'lonlat': '21.33363,46.19444', 'residents_all_six': 421, 'cum_pct_all_six': np.float64(78.1)}
+{'rank': 7, 'type': 'pocket park or playground', 'neighbourhood': 'Sânicolaul Mic', 'lonlat': '21.33363,46.14407', 'residents_all_six': 351, 'cum_pct_all_six': np.float64(78.4)}
+{'rank': 8, 'type': 'service point', 'neighbourhood': 'Sânicolaul Mic', 'lonlat': '21.33363,46.14407', 'residents_all_six': 2951, 'cum_pct_all_six': np.float64(80.5)}
+{'rank': 9, 'type': 'service point', 'neighbourhood': 'Mureșel', 'lonlat': '21.32302,46.15777', 'residents_all_six': 274, 'cum_pct_all_six': np.float64(80.7)}
+{'rank': 10, 'type': 'pocket park or playground', 'neighbourhood': 'Micălaca', 'lonlat': '21.36201,46.16979', 'residents_all_six': 239, 'cum_pct_all_six': np.float64(80.8)}
+{'rank': 11, 'type': 'service point', 'neighbourhood': 'Micălaca', 'lonlat': '21.36201,46.16979', 'residents_all_six': 203, 'cum_pct_all_six': np.float64(81.0)}
+{'rank': 12, 'type': 'bus stop', 'neighbourhood': 'Sânicolaul Mic', 'lonlat': '21.34804,46.13320', 'residents_all_six': 181, 'cum_pct_all_six': np.float64(81.1)}
+{'rank': 13, 'type': 'service point', 'neighbourhood': 'Ion G. Duca', 'lonlat': '21.28422,46.20258', 'residents_all_six': 181, 'cum_pct_all_six': np.float64(81.2)}
+{'rank': 14, 'type': 'bus stop', 'neighbourhood': 'Mureșel', 'lonlat': '21.31669,46.15547', 'residents_all_six': 172, 'cum_pct_all_six': np.float64(81.4)}
+{'rank': 15, 'type': 'service point', 'neighbourhood': 'Alfa', 'lonlat': '21.29962,46.16233', 'residents_all_six': 168, 'cum_pct_all_six': np.float64(81.5)}

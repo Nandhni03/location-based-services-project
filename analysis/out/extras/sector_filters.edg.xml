@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<edges>
+    <!-- Ghent-style modal filters (through-centre local streets) -->
+    <edge id="1489927876#0"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/><lane index="1" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="1106556796"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/><lane index="1" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="5031875"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/><lane index="1" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="-1489935286"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="295127080"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/><lane index="1" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="209742267#0"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/><lane index="1" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="209733030#0"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/><lane index="1" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="704850243#0"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="16066557#0"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/><lane index="1" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="15738097#0"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/><lane index="1" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="-1106556795#1"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/><lane index="1" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/><lane index="2" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="20454021"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+    <edge id="1591876632#1"><lane index="0" disallow="passenger private motorcycle moped delivery evehicle hov custom1 custom2"/></edge>
+</edges>

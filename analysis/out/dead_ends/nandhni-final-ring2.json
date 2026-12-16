@@ -1,0 +1,454 @@
+{
+ "ref": "nandhni-p0b-model-fix",
+ "scen": "nandhni-final-ring2",
+ "dead_ref": 448,
+ "dead_scen": 462,
+ "new_dead": [
+  {
+   "id": "-1446235454#1",
+   "name": "Strada Nicolae Bălcescu",
+   "type": "highway.secondary",
+   "m": 151,
+   "lonlat": [
+    21.31668,
+    46.17036
+   ],
+   "to_node": "132322300"
+  },
+  {
+   "id": "-1489935282#1",
+   "name": "Piața Bibici Margareta",
+   "type": "highway.secondary",
+   "m": 19,
+   "lonlat": [
+    21.32012,
+    46.17049
+   ],
+   "to_node": "1835556113"
+  },
+  {
+   "id": "-608846233#1",
+   "name": "Strada Horia",
+   "type": "highway.tertiary",
+   "m": 116,
+   "lonlat": [
+    21.31635,
+    46.17616
+   ],
+   "to_node": "2452460110"
+  },
+  {
+   "id": "13040460#9",
+   "name": "Calea Romanilor",
+   "type": "highway.primary",
+   "m": 170,
+   "lonlat": [
+    21.32315,
+    46.16201
+   ],
+   "to_node": "2199381137"
+  },
+  {
+   "id": "1489935273#0",
+   "name": "Strada Romul Veliciu",
+   "type": "highway.tertiary",
+   "m": 71,
+   "lonlat": [
+    21.31997,
+    46.17564
+   ],
+   "to_node": "13656719656"
+  },
+  {
+   "id": "1591644629#4",
+   "name": "Bulevardul Decebal",
+   "type": "highway.tertiary",
+   "m": 36,
+   "lonlat": [
+    21.31987,
+    46.16787
+   ],
+   "to_node": "2199309153"
+  },
+  {
+   "id": "209746520#0",
+   "name": "Strada Preparandiei",
+   "type": "highway.secondary",
+   "m": 22,
+   "lonlat": [
+    21.31976,
+    46.16628
+   ],
+   "to_node": "2199341031"
+  },
+  {
+   "id": "302873901",
+   "name": "",
+   "type": "highway.residential",
+   "m": 11,
+   "lonlat": [
+    21.3114,
+    46.18144
+   ],
+   "to_node": "3073229689"
+  },
+  {
+   "id": "439000250",
+   "name": "Strada Tribunul Dobra",
+   "type": "highway.primary",
+   "m": 140,
+   "lonlat": [
+    21.31876,
+    46.16816
+   ],
+   "to_node": "2199309153"
+  },
+  {
+   "id": "439000252#4",
+   "name": "Strada Tribunul Dobra",
+   "type": "highway.primary",
+   "m": 16,
+   "lonlat": [
+    21.31698,
+    46.16966
+   ],
+   "to_node": "33616740"
+  },
+  {
+   "id": "519535438#0",
+   "name": "Strada Episcopiei",
+   "type": "highway.tertiary",
+   "m": 167,
+   "lonlat": [
+    21.31526,
+    46.17555
+   ],
+   "to_node": "2452460110"
+  },
+  {
+   "id": "533224272#0",
+   "name": "Strada Episcopiei",
+   "type": "highway.tertiary",
+   "m": 114,
+   "lonlat": [
+    21.31124,
+    46.17434
+   ],
+   "to_node": "249227814"
+  },
+  {
+   "id": "536145589#2",
+   "name": "Strada Banatului",
+   "type": "highway.primary",
+   "m": 99,
+   "lonlat": [
+    21.32183,
+    46.15934
+   ],
+   "to_node": "2199381135"
+  },
+  {
+   "id": "608272184",
+   "name": "Strada A. D. Xenopol",
+   "type": "highway.tertiary",
+   "m": 1,
+   "lonlat": [
+    21.31843,
+    46.17534
+   ],
+   "to_node": "8297632660"
+  }
+ ],
+ "cut_off": [
+  {
+   "id": "-1446235454#1",
+   "name": "Strada Nicolae Bălcescu",
+   "type": "highway.secondary",
+   "m": 151,
+   "lonlat": [
+    21.31668,
+    46.17036
+   ],
+   "to_node": "132322300"
+  },
+  {
+   "id": "-23088392",
+   "name": "Strada Ludovic Szantay",
+   "type": "highway.residential",
+   "m": 177,
+   "lonlat": [
+    21.31422,
+    46.16939
+   ],
+   "to_node": "249227298"
+  },
+  {
+   "id": "1106556798#0",
+   "name": "Bulevardul Revoluției",
+   "type": "highway.primary",
+   "m": 0,
+   "lonlat": [
+    21.31835,
+    46.1762
+   ],
+   "to_node": "132304864"
+  },
+  {
+   "id": "1106556798#1",
+   "name": "Bulevardul Revoluției",
+   "type": "highway.primary",
+   "m": 63,
+   "lonlat": [
+    21.31805,
+    46.17562
+   ],
+   "to_node": "5150023241"
+  },
+  {
+   "id": "13040460#9",
+   "name": "Calea Romanilor",
+   "type": "highway.primary",
+   "m": 170,
+   "lonlat": [
+    21.32315,
+    46.16201
+   ],
+   "to_node": "2199381137"
+  },
+  {
+   "id": "13970514#0",
+   "name": "Strada Romul Veliciu",
+   "type": "highway.primary_link",
+   "m": 22,
+   "lonlat": [
+    21.31848,
+    46.17612
+   ],
+   "to_node": "132304864"
+  },
+  {
+   "id": "1446235454#0",
+   "name": "Strada Nicolae Bălcescu",
+   "type": "highway.secondary",
+   "m": 150,
+   "lonlat": [
+    21.31669,
+    46.17033
+   ],
+   "to_node": "206256768"
+  },
+  {
+   "id": "1464965692",
+   "name": "Bulevardul Decebal",
+   "type": "highway.tertiary",
+   "m": 7,
+   "lonlat": [
+    21.31949,
+    46.17491
+   ],
+   "to_node": "9722329422"
+  },
+  {
+   "id": "1489927875",
+   "name": "Bulevardul Revoluției",
+   "type": "highway.primary",
+   "m": 267,
+   "lonlat": [
+    21.31999,
+    46.17767
+   ],
+   "to_node": "161438738"
+  },
+  {
+   "id": "1489935273#0",
+   "name": "Strada Romul Veliciu",
+   "type": "highway.tertiary",
+   "m": 71,
+   "lonlat": [
+    21.31997,
+    46.17564
+   ],
+   "to_node": "13656719656"
+  },
+  {
+   "id": "1591644626#3",
+   "name": "Bulevardul Revoluției",
+   "type": "highway.primary",
+   "m": 159,
+   "lonlat": [
+    21.31839,
+    46.17629
+   ],
+   "to_node": "8297694512"
+  },
+  {
+   "id": "1591644629#4",
+   "name": "Bulevardul Decebal",
+   "type": "highway.tertiary",
+   "m": 36,
+   "lonlat": [
+    21.31987,
+    46.16787
+   ],
+   "to_node": "2199309153"
+  },
+  {
+   "id": "172749218#0",
+   "name": "Calea Romanilor",
+   "type": "highway.primary",
+   "m": 177,
+   "lonlat": [
+    21.32333,
+    46.16201
+   ],
+   "to_node": "cluster_1836168008_1836168019_1836168020_2199381155_#2more"
+  },
+  {
+   "id": "19795909#0",
+   "name": "Bulevardul Decebal",
+   "type": "highway.tertiary",
+   "m": 18,
+   "lonlat": [
+    21.31967,
+    46.17492
+   ],
+   "to_node": "415336788"
+  },
+  {
+   "id": "20453972#0",
+   "name": "Strada A. D. Xenopol",
+   "type": "highway.primary_link",
+   "m": 11,
+   "lonlat": [
+    21.3182,
+    46.17542
+   ],
+   "to_node": "218493092"
+  },
+  {
+   "id": "222806860#0",
+   "name": "Strada Vasile Alecsandri",
+   "type": "highway.residential",
+   "m": 213,
+   "lonlat": [
+    21.31556,
+    46.17482
+   ],
+   "to_node": "247064066"
+  },
+  {
+   "id": "23088271#0",
+   "name": "Strada Gheorghe Barițiu",
+   "type": "highway.residential",
+   "m": 103,
+   "lonlat": [
+    21.31471,
+    46.16871
+   ],
+   "to_node": "249227208"
+  },
+  {
+   "id": "23088271#1",
+   "name": "Strada Gheorghe Barițiu",
+   "type": "highway.residential",
+   "m": 19,
+   "lonlat": [
+    21.31437,
+    46.16864
+   ],
+   "to_node": "249227207"
+  },
+  {
+   "id": "23088392",
+   "name": "Strada Ludovic Szantay",
+   "type": "highway.residential",
+   "m": 178,
+   "lonlat": [
+    21.31425,
+    46.16925
+   ],
+   "to_node": "249227208"
+  },
+  {
+   "id": "23301248#0",
+   "name": "Strada Grigore Alexandrescu",
+   "type": "highway.primary",
+   "m": 36,
+   "lonlat": [
+    21.31586,
+    46.16935
+   ],
+   "to_node": "249227210"
+  },
+  {
+   "id": "23301248#2",
+   "name": "Strada Grigore Alexandrescu",
+   "type": "highway.primary",
+   "m": 94,
+   "lonlat": [
+    21.31649,
+    46.16829
+   ],
+   "to_node": "252229911"
+  },
+  {
+   "id": "24878041#0",
+   "name": "Strada Banatului",
+   "type": "highway.primary",
+   "m": 42,
+   "lonlat": [
+    21.32171,
+    46.15928
+   ],
+   "to_node": "270334523"
+  },
+  {
+   "id": "47188484",
+   "name": "Bulevardul Decebal",
+   "type": "highway.tertiary",
+   "m": 13,
+   "lonlat": [
+    21.31945,
+    46.17479
+   ],
+   "to_node": "586704567"
+  },
+  {
+   "id": "519535438#0",
+   "name": "Strada Episcopiei",
+   "type": "highway.tertiary",
+   "m": 167,
+   "lonlat": [
+    21.31526,
+    46.17555
+   ],
+   "to_node": "2452460110"
+  },
+  {
+   "id": "536145589#2",
+   "name": "Strada Banatului",
+   "type": "highway.primary",
+   "m": 99,
+   "lonlat": [
+    21.32183,
+    46.15934
+   ],
+   "to_node": "2199381135"
+  },
+  {
+   "id": "608272184",
+   "name": "Strada A. D. Xenopol",
+   "type": "highway.tertiary",
+   "m": 1,
+   "lonlat": [
+    21.31843,
+    46.17534
+   ],
+   "to_node": "8297632660"
+  }
+ ],
+ "main_network_edges": [
+  9299,
+  9240
+ ]
+}
