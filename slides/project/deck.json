@@ -1,0 +1,13 @@
+{"v":5,"createdOnFiles":{"v":1,"at":"2026-12-16T21:40:31Z"},"lists":"css","format":{"v":1,"shared":["project/deck.css"]},
+"title":"Arad 15-minute city: presentation",
+"order":["cover","problem","plan-exists","method","lights","step-a","step-b","result","ring","modes","cycling","green","evidence","steps","ask","limits"],
+"cover":"cover",
+"sections":{
+ "s1":{"description":"The problem: through traffic jams Arad's centre and three in ten residents cannot walk to daily needs.","start":"cover"},
+ "s2":{"description":"How we tested Arad's own plan in a checked traffic simulation.","start":"plan-exists"},
+ "s3":{"description":"The results: lights, step A, step B, the full plan and the ring road.","start":"lights"},
+ "s4":{"description":"Beyond the car: walking, cycling, green space and the evidence on closing streets.","start":"modes"},
+ "s5":{"description":"The plan in steps, what we ask the council for, and the limits.","start":"steps"}},
+"faces":{"fraunces":{"family":"Fraunces","href":"https://fonts.googleapis.com/css2?family=Fraunces:wght@600..700&display=swap"},
+ "ibm-plex-sans":{"family":"IBM Plex Sans","href":"https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap"}},
+"designSystems":[]}

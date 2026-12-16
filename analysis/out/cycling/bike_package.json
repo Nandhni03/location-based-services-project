@@ -1,0 +1,113 @@
+{
+ "candidates": 120,
+ "candidate_km": 132.0,
+ "picked": [
+  {
+   "pick": 1,
+   "street": "Strada Henri Coandă",
+   "km": 0.42,
+   "km_total": 0.42,
+   "all_six_pct": 80.6,
+   "nature20_pct": 30.1
+  },
+  {
+   "pick": 2,
+   "street": "Calea Bodrogului",
+   "km": 2.26,
+   "km_total": 2.69,
+   "all_six_pct": 80.6,
+   "nature20_pct": 35.4
+  },
+  {
+   "pick": 3,
+   "street": "Strada Șezătorii",
+   "km": 0.54,
+   "km_total": 3.22,
+   "all_six_pct": 80.6,
+   "nature20_pct": 37.4
+  },
+  {
+   "pick": 4,
+   "street": "Strada Constituției",
+   "km": 1.82,
+   "km_total": 5.04,
+   "all_six_pct": 84.4,
+   "nature20_pct": 37.7
+  },
+  {
+   "pick": 5,
+   "street": "Strada Gheorghe Popa de Teiuș",
+   "km": 0.35,
+   "km_total": 5.39,
+   "all_six_pct": 84.4,
+   "nature20_pct": 38.2
+  },
+  {
+   "pick": 6,
+   "street": "Strada Petru Rareș",
+   "km": 2.26,
+   "km_total": 7.64,
+   "all_six_pct": 87.8,
+   "nature20_pct": 38.2
+  },
+  {
+   "pick": 7,
+   "street": "Strada Profesor Doctor Aurel Ardelean",
+   "km": 2.01,
+   "km_total": 9.65,
+   "all_six_pct": 87.8,
+   "nature20_pct": 39.2
+  },
+  {
+   "pick": 8,
+   "street": "Strada Cocorilor",
+   "km": 2.72,
+   "km_total": 12.37,
+   "all_six_pct": 87.8,
+   "nature20_pct": 40.3
+  },
+  {
+   "pick": 9,
+   "street": "Strada Tribunul Dobra",
+   "km": 0.37,
+   "km_total": 12.74,
+   "all_six_pct": 87.8,
+   "nature20_pct": 40.5
+  },
+  {
+   "pick": 10,
+   "street": "Strada Câmpurilor",
+   "km": 1.24,
+   "km_total": 13.98,
+   "all_six_pct": 88.2,
+   "nature20_pct": 40.5
+  },
+  {
+   "pick": 11,
+   "street": "Strada Banu Mărăcine",
+   "km": 0.82,
+   "km_total": 14.8,
+   "all_six_pct": 88.2,
+   "nature20_pct": 40.7
+  },
+  {
+   "pick": 12,
+   "street": "Strada General Praporgescu",
+   "km": 1.31,
+   "km_total": 16.11,
+   "all_six_pct": 88.6,
+   "nature20_pct": 40.7
+  }
+ ],
+ "today": {
+  "all_six_pct": null
+ },
+ "package_km": 16.11,
+ "greenway_km": 6.5,
+ "all_six_pct_package": 88.6,
+ "nature20_pct_package": 40.7,
+ "nature20_pct_today": 29.1,
+ "all_six_pct_today": 80.5,
+ "pairs_pct_today": 19.5,
+ "pairs_pct_package": 24.2
+}

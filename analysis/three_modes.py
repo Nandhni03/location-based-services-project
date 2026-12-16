@@ -135,8 +135,12 @@ W = h.res.to_numpy(); print(f"residents on homes: {W.sum():,.0f}")
 
 MASK = {"walk": WOK, "bike_comfort": BOK & (LTS <= 2), "bike_any": BOK, "car": COK}
 def snap(mode, mask=None):
+    """Nodes a home or a destination can attach to: only pieces of this mode's network with at least 200 nodes,
+    so nobody is attached to an isolated car park or a stub of path that leads nowhere."""
     m = MASK[mode] if mask is None else mask
-    nodes = np.unique(np.concatenate([I[m], J[m]])); t = cKDTree(XY[nodes])
+    g_ = csr_matrix(coo_matrix((np.ones(m.sum()), (I[m], J[m])), shape=(N, N)))
+    _, lab_ = connected_components(g_, directed=False); sz = np.bincount(lab_)
+    nodes = np.unique(np.concatenate([I[m], J[m]])); nodes = nodes[sz[lab_[nodes]] >= 200]; t = cKDTree(XY[nodes])
     return nodes, t
 def times(net, mode, mask=None):
     nodes, t = snap(mode, mask)
@@ -186,7 +190,7 @@ start_pt = shapely.ops.nearest_points(riv, cen)[0]
 ceala = nature.loc[nature.ha.idxmax()].geometry if False else None
 forest = ar[(ar.landuse == "forest") & (ar.ha > 2000)].geometry.union_all()
 end_pt = shapely.ops.nearest_points(forest.boundary, start_pt)[0]
-s0 = tree.query(start_pt.coords[0])[1]; e0 = tree.query(end_pt.coords[0])[1]
+_n, _t = snap("bike_comfort"); s0 = _n[_t.query(start_pt.coords[0])[1]]; e0 = _n[_t.query(end_pt.coords[0])[1]]
 incor = shapely.contains(corr, mid)
 cost = np.where(incor, 1.0, 6.0) * L * np.where(LTS <= 2, 1.0, 2.0)  # prefer riverside, low-stress ways
 g = graph(BOK | WOK, cost)
@@ -196,7 +200,13 @@ while path[-1] != s0 and pred[path[-1]] >= 0: path.append(pred[path[-1]])
 path = path[::-1]
 pairs = set(zip(path[:-1], path[1:])) | set(zip(path[1:], path[:-1]))
 on = np.array([(a, b) in pairs for a, b in zip(I, J)])
-glen = L[on].sum(); before = pd.Series(L[on]).groupby(LTS[on]).sum().div(1000).round(2).to_dict()
+glen = L[on].sum()
+state = np.where(~BOK, "no cycling allowed today (footway)", np.where(LTS <= 2, "calm today", "stressful today"))
+before = pd.Series(L[on]).groupby(state[on]).sum().div(1000).round(2).to_dict()
+fix = pd.DataFrame({"street": ln.name.to_numpy()[R][on], "highway": ln.highway.to_numpy()[R][on], "state": state[on], "m": L[on]})
+fix = fix[fix.state != "calm today"].groupby(["street", "highway", "state"], dropna=False).m.sum().round().sort_values(ascending=False)
+print("greenway sections to build or upgrade:"); print(fix.head(15).to_string())
+fix.to_csv(O + "greenway_fixes.csv")
 print(f"greenway: {glen/1000:.1f} km, today by stress: {before}")
 LTS_g = LTS.copy(); LTS_g[on] = 1
 # extra: also add the river-bank connectors (gaps) as new links where nodes on the path are > 0 apart is not needed; the path is continuous.
@@ -239,7 +249,7 @@ city = {"residents": round(W.sum()),
         "infra_km_city": km_city, "infra_km_metro": km, "infra_pieces": int(len(comp_km)), "largest_piece_km": round(float(comp_km.iloc[0]), 1),
         "largest_piece_share": round(float(comp_km.iloc[0] / comp_km.sum() * 100), 1),
         "lts_km_city": {int(k): v for k, v in ltskm_city.items()}, "pairs_comfortable_pct": round(float(pair_ok.mean() * 100), 1),
-        "greenway_km": round(glen / 1000, 1), "greenway_lts_today_km": {int(k): v for k, v in before.items()}}
+        "greenway_km": round(glen / 1000, 1), "greenway_today_km": before}
 json.dump(city, open(O + "three_modes_city.json", "w"), indent=1, ensure_ascii=False)
 print(json.dumps(city, indent=1, ensure_ascii=False))
 # for maps

@@ -1,20 +1,20 @@
 {
  "residents": 156831,
  "all_six_15": {
-  "walk": 63.7,
-  "bike_comfort": 61.8,
+  "walk": 63.8,
+  "bike_comfort": 80.5,
   "bike_any": 93.9,
-  "car": 99.5
+  "car": 99.7
  },
  "nature_15": {
   "walk": 0.6,
-  "bike_comfort": 15.2,
+  "bike_comfort": 16.4,
   "bike_any": 27.3,
-  "car": 91.4
+  "car": 91.5
  },
  "nature_15_greenway": {
   "walk": 0.6,
-  "bike_comfort": 15.2
+  "bike_comfort": 16.4
  },
  "nature_30_walk": {
   "today": 8.5,
@@ -38,9 +38,9 @@
   "4": 79.8
  },
  "pairs_comfortable_pct": 19.5,
- "greenway_km": 6.2,
- "greenway_lts_today_km": {
-  "1": 2.85,
-  "2": 3.34
+ "greenway_km": 6.5,
+ "greenway_today_km": {
+  "calm today": 5.97,
+  "no cycling allowed today (footway)": 0.55
  }
 }

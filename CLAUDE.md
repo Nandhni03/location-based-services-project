@@ -85,3 +85,15 @@ Earlier single tests: `nandhni-avram-iancu-pedestrian`, `nandhni-square-lazar-{p
 - Sources: `reports/Arad plan reference sources.md`; app list `analysis/out/refs.json`. Adaptive-light gains are an upper bound (untuned SUMO default lights).
 - App rebuild: ALWAYS all five, in order: `export_app`, `export_links`, `export_stats`, `export_act`, `export_v3` (a subset breaks the page: export_app drops fields the others add). Web app v4 = version 1797434914-1024.
 - Dead ends: `analysis/dead_ends.py <ref> <scenario>` (new dead ends, cut-off streets); `analysis/access_fix.py` (two-way access edges + turning points, iterate with `tram_scenario.py ... --access`; restate existing connections; new turns at lights `uncontrolled`). **The plan shown in the app is `nandhni-plan`** (full plan + 7 junctions + access fix: 0 streets cut off, 12 cul-de-sacs with turning space). App v4.1 = version 1797438745-56a3.
+
+## Added 2026-12-16 (round 3: three modes, cycling, wellbeing, fair tests)
+
+- **Memory rule:** run analysis Python under `systemd-run --user --scope -q -p MemoryMax=12G -p MemorySwapMax=0 python3 ...` (an unbounded debug loop hit 48 GB on 22:52 and the OOM killer took VS Code and the session with it). Always guard predecessor-walks (`pred >= 0`). Simulations use ~0.65 GB each; run at most ~10 at once.
+- **Container paths:** the lab container only mounts the project folder; scripts it runs must live under `lbs-course/` (not /tmp).
+- `analysis/three_modes.py`: OSM full tags (`valhalla/custom_files/arad.osm.pbf` → `analysis/out/cycling/osm_lines.gpkg`, `osm_areas.gpkg`), simplified LTS, walk / calm bike / any bike / car reach of the six needs and of nature; homes attach only to connected network pieces ≥200 nodes. City (140,474): 70.5 / 85.3 / 98.7 / 99.8%.
+- `analysis/bike_gaps.py`: 120 busy streets tested as protected lanes; greedy 12-street, 16.1 km package + 6.5 km greenway to Pădurea Ceala: calm all-six 85.3 → 94.3%. Maps: `analysis/cycling_map.py [--package]`.
+- `analysis/wellbeing.py`: scorecard (WHO 300 m / 1 ha green 19.3%, 0.5 ha 24.7%; walking, calm cycling) + greedy new parks on open land (→ only 25.6%).
+- Fair tests: `analysis/tuned_lights.py` → `nandhni-p0b-tuned` (Webster-retimed fixed lights); 10 seeds for 0b and plan; `nandhni-plan-d92` (8% fewer trips); `nandhni-plan-rares` (Petru Rareș road diet; `road_diet.py`, `road_diet_tls.py`, `actuate_ids.py` — carried-over programs fail on lane changes, let netconvert rebuild those lights).
+- Research: `reports/Arad liveability and street closure evidence.md`.
+- Web app v5.4–5.9: "Work in progress" panel at the top (update it and the team-doc Overview table with real `date` times), sections "On foot, by bike or by car", "Neighbourhood scorecard", "Why close streets: the evidence", "Cycling: join the pieces…", "How we got to the plan" (stage 8), PMUD demand check in "How sure we are". Image `webapp/cycling-plan.jpg`.
+- GitHub copy: `~/Documents/uvt-gis/master/location-based-services-project` (rsync with its .gitignore; Nandhni commits with `--no-gpg-sign`, no co-author line).

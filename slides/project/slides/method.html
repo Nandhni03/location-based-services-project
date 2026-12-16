@@ -1,0 +1,11 @@
+<section id="method" class="foot">
+<p class="eyebrow">How we tested</p>
+<h2>A traffic simulation of the morning rush hour, corrected and checked against the city’s own numbers</h2>
+<div class="row" style="margin-top:12px">
+<div class="card rise"><h3>The model</h3><p>SUMO 1.29, the course model of the Arad metropolitan area: about 18,000 car and truck trips between 7 and 8, every street from OpenStreetMap. Trams and buses from the CTP timetable in a second version.</p></div>
+<div class="card rise d1"><h3>Three fixes first</h3><p>Trucks barred from the centre (council rule HCL 303/2016), Podul Traian at 50 km/h instead of 100, and 244 false crossings removed. This corrected model is “today”.</p></div>
+<div class="card rise d2"><h3>Checked</h3><p>Peak car times on three of the four routes the PMUD measured are within about 30%. The traffic volume is the right order of magnitude, if anything light. Each scenario runs 3 times; the headline two, 10 times.</p></div>
+</div>
+<p class="source">Limit: traffic volumes are borrowed from Timișoara because Arad’s counts are not public, so results show directions and sizes, not forecasts.</p>
+<aside>Be upfront about the model. It is the teacher's SUMO model; we corrected three errors before trusting it. We checked it against the PMUD's measured travel times and against its count of car trips per day: the volume is the right order of magnitude. The honest limit is that the traffic is borrowed from Timișoara, so read the results as directions and sizes. Each scenario was run three times with different random seeds; today and the final plan ten times each, which gives the 95% ranges you will see.</aside>
+</section>
